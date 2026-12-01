@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-23T23:36:24.852751Z",
-  "last_updated_readable": "November 23, 2026 at 23:36 UTC",
+  "last_updated": "2026-12-01T01:22:58.927041Z",
+  "last_updated_readable": "December 01, 2026 at 01:22 UTC",
   "statistics": {
     "total_movies": 168,
     "successful_omdb_queries": 168,
-    "successful_streaming_queries": 152,
+    "successful_streaming_queries": 151,
     "omdb_success_rate": "100.0%",
-    "streaming_success_rate": "90.5%"
+    "streaming_success_rate": "89.9%"
   },
   "data_sources": {
     "podcast": "Maximum Fun - Friendly Fire",
