@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T09:42:03.591703Z",
+  "last_updated": "2026-12-21T20:59:12.725981Z",
   "total_movies": 168,
   "movies": [
     {
@@ -39,6 +39,19 @@
           "price": "USD3.99"
         },
         {
+          "service": "apple",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/duck-soup/umc.cmc.61cw5myr098h8fsd9dqxu9emx?playableId=tvs.sbd.9001%3A293839271",
+          "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12a9f77c-ebe3-6f31-4bf9-0ba448f50fa3"
+        },
+        {
           "service": "fandango",
           "type": "buy",
           "quality": "hd",
@@ -51,19 +64,6 @@
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/duck-soup/umc.cmc.61cw5myr098h8fsd9dqxu9emx?playableId=tvs.sbd.9001%3A293839271",
           "price": "USD3.99"
-        },
-        {
-          "service": "apple",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/duck-soup/umc.cmc.61cw5myr098h8fsd9dqxu9emx?playableId=tvs.sbd.9001%3A293839271",
-          "price": "USD14.99"
-        },
-        {
-          "service": "prime",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12a9f77c-ebe3-6f31-4bf9-0ba448f50fa3"
         }
       ],
       "ar": null,
@@ -166,12 +166,6 @@
           "link": "https://therokuchannel.roku.com/details/26ae7dbcd0d25592a2e13cc28064b19b"
         },
         {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5f5ad94b638b1800139e73bf/details"
-        },
-        {
           "service": "tubi",
           "type": "free",
           "quality": "hd",
@@ -190,12 +184,6 @@
           "link": "https://www.amazon.com/gp/video/detail/0F94NMMG43TFGNBUXV8QZB2WWT?ref_=atv_dp"
         },
         {
-          "service": "hoopla",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.hoopladigital.com/movie/12850159"
-        },
-        {
           "service": "prime",
           "type": "subscription",
           "quality": "sd",
@@ -209,16 +197,28 @@
         },
         {
           "service": "fandango",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://athome.fandango.com/content/browse/details/A-Midnight-Clear/1362197",
+          "price": "USD7.99"
+        },
+        {
+          "service": "hoopla",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.hoopladigital.com/movie/12850159"
+        },
+        {
+          "service": "plutotv",
           "type": "free",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/A-Midnight-Clear/1362197"
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/5f5ad94b638b1800139e73bf/"
         },
         {
           "service": "fandango",
-          "type": "rent",
-          "quality": "sd",
-          "link": "https://athome.fandango.com/content/browse/details/A-Midnight-Clear/1362197",
-          "price": "USD2.99"
+          "type": "free",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/A-Midnight-Clear/1362197"
         },
         {
           "service": "fandango",
@@ -229,17 +229,17 @@
         },
         {
           "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
+          "type": "rent",
+          "quality": "sd",
           "link": "https://athome.fandango.com/content/browse/details/A-Midnight-Clear/1362197",
-          "price": "USD9.99"
+          "price": "USD2.99"
         },
         {
           "service": "fandango",
           "type": "buy",
-          "quality": "sd",
+          "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/A-Midnight-Clear/1362197",
-          "price": "USD7.99"
+          "price": "USD9.99"
         },
         {
           "service": "roku",
@@ -274,13 +274,6 @@
           "type": "addon",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0L493T5GIRX1XCYI3E05YI6OM8?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0L493T5GIRX1XCYI3E05YI6OM8?ref_=atv_dp",
-          "price": "USD3.99"
         },
         {
           "service": "prime",
@@ -320,6 +313,13 @@
           "type": "subscription",
           "quality": "sd",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b5f0ef-8362-b43b-24cd-dfd071b12c20"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0L493T5GIRX1XCYI3E05YI6OM8?ref_=atv_dp",
+          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -353,21 +353,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/d00be81c46015c07b725e1b48a1793dc"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0N8VNX138FWG8S5AC7C58T1HY1?ref_=atv_dp",
-          "price": "USD14.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0OSAJSFX4B71U1B1PIMSUKLNFM?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://app.roku.com/details/d00be81c46015c07b725e1b48a1793dc"
         },
         {
           "service": "fandango",
@@ -382,6 +368,27 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Troy-Theatrical/10148",
           "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0N8VNX138FWG8S5AC7C58T1HY1?ref_=atv_dp",
+          "price": "USD7.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0N8VNX138FWG8S5AC7C58T1HY1?ref_=atv_dp",
+          "price": "USD4.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0OSAJSFX4B71U1B1PIMSUKLNFM?ref_=atv_dp",
+          "price": "USD7.99"
         },
         {
           "service": "fandango",
@@ -397,13 +404,6 @@
           "link": "https://www.disneyplus.com/browse/entity-d8b996f9-b957-408d-bfc4-6e248a63e053"
         },
         {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0N8VNX138FWG8S5AC7C58T1HY1?ref_=atv_dp",
-          "price": "USD4.99"
-        },
-        {
           "service": "hulu",
           "type": "addon",
           "quality": "hd",
@@ -413,7 +413,13 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5c51f111aea694d1b6eea0f7/details"
+          "link": "https://pluto.tv/us/movies/5c51f111aea694d1b6eea0f7/"
+        },
+        {
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/ALVE01M0VKQ7YNEP7TK0YH522QGFP9/"
         }
       ],
       "ar": null,
@@ -472,23 +478,22 @@
         {
           "service": "prime",
           "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0IP5M2MT4GFRFLP15HA9YTX5CC?ref_=atv_dp",
-          "price": "USD1.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0IP5M2MT4GFRFLP15HA9YTX5CC?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0IP5M2MT4GFRFLP15HA9YTX5CC?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0IP5M2MT4GFRFLP15HA9YTX5CC?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0IP5M2MT4GFRFLP15HA9YTX5CC?ref_=atv_dp",
+          "price": "USD5.00"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0IP5M2MT4GFRFLP15HA9YTX5CC?ref_=atv_dp"
         },
         {
           "service": "mgmplus",
@@ -621,12 +626,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTEyMTQzMjQ0MTJeQTJeQWpwZ15BbWU4MDcyMjg4OTEx._V1_QL75_UY562_CR9,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "criterion",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.criterionchannel.com/films/UReyOMuB/battleship-potemkin"
-        },
-        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
@@ -645,6 +644,12 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0GDTSW8RXPG9WZ9TYULO555FFQ?ref_=atv_dp",
           "price": "USD2.99"
+        },
+        {
+          "service": "criterion",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.criterionchannel.com/films/UReyOMuB/battleship-potemkin"
         },
         {
           "service": "hbo",
@@ -678,29 +683,36 @@
         },
         {
           "service": "fandango",
-          "type": "rent",
+          "type": "buy",
           "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Battleship-Potemkin/138493",
+          "price": "USD13.99"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/b005fe1e284852bdb5ac279b97272ad7"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/b005fe1e284852bdb5ac279b97272ad7"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "sd",
           "link": "https://athome.fandango.com/content/browse/details/Battleship-Potemkin/138493",
           "price": "USD2.99"
         },
         {
           "service": "fandango",
-          "type": "buy",
+          "type": "rent",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Battleship-Potemkin/138493",
-          "price": "USD5.00"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/b005fe1e284852bdb5ac279b97272ad7"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/b005fe1e284852bdb5ac279b97272ad7"
+          "price": "USD3.99"
         },
         {
           "service": "kanopy",
@@ -827,13 +839,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/exodus/umc.cmc.43m6x8i0l0noq5r30cpkgukix?playableId=tvs.sbd.9001%3A1622073834",
-          "price": "USD12.99"
-        },
-        {
-          "service": "hoopla",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.hoopladigital.com/movie/12322296"
+          "price": "USD4.99"
         },
         {
           "service": "fandango",
@@ -848,6 +854,12 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Exodus/140713",
           "price": "USD14.99"
+        },
+        {
+          "service": "hoopla",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.hoopladigital.com/movie/12322296"
         },
         {
           "service": "apple",
@@ -879,18 +891,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMzVmZWZjZjEtNDk2OC00ZDUxLTg5NzktYWJhZTJiYTlkMzhmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/6446f20e559c07001a06ee31/details"
-        },
-        {
-          "service": "kanopy",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.kanopy.com/en/product/14120524"
-        },
-        {
           "service": "fandango",
           "type": "buy",
           "quality": "uhd",
@@ -908,15 +908,15 @@
           "service": "prime",
           "type": "buy",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0QT3B9RBFYEAVCVTQKQ7M93U3U?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0QT3B9RBFYEAVCVTQKQ7M93U3U?ref_=atv_dp",
+          "price": "USD14.99"
         },
         {
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0QT3B9RBFYEAVCVTQKQ7M93U3U?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0QT3B9RBFYEAVCVTQKQ7M93U3U?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "plex",
@@ -933,6 +933,18 @@
           "price": "USD3.99"
         },
         {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/6446f20e559c07001a06ee31/"
+        },
+        {
+          "service": "kanopy",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.kanopy.com/en/product/14120524"
+        },
+        {
           "service": "apple",
           "type": "rent",
           "quality": "uhd",
@@ -945,6 +957,12 @@
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/overlord/umc.cmc.3gw4mef0x15dqpbcvbqjx76dr?playableId=tvs.sbd.9001%3A1439493396",
           "price": "USD14.99"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/661d982bbf522d00134e0ab5/"
         }
       ],
       "ar": null,
@@ -1042,12 +1060,6 @@
           "service": "apple",
           "type": "addon",
           "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/the-secret-invasion/umc.cmc.45zsev7chjfaebprn2barx7i9?playableId=tvs.sbd.1000464%3AMV000060720000"
-        },
-        {
-          "service": "apple",
-          "type": "addon",
-          "quality": "hd",
           "link": "https://tv.apple.com/us/movie/the-secret-invasion/umc.cmc.45zsev7chjfaebprn2barx7i9?playableId=tvs.sbd.1000185%3AMV000060720000"
         },
         {
@@ -1077,16 +1089,16 @@
           "price": "USD12.99"
         },
         {
-          "service": "mgmplus",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.mgmplus.com/movie/the-secret-invasion-1964"
-        },
-        {
           "service": "prime",
           "type": "subscription",
           "quality": "sd",
           "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3e66183e-1ac2-41b8-8a95-79c1dd87af09"
+        },
+        {
+          "service": "mgmplus",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.mgmplus.com/movie/the-secret-invasion-1964"
         },
         {
           "service": "tubi",
@@ -1099,6 +1111,12 @@
           "type": "addon",
           "quality": "hd",
           "link": "https://therokuchannel.roku.com/details/f618b849fbb4566192945529e7526358"
+        },
+        {
+          "service": "apple",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/the-secret-invasion/umc.cmc.45zsev7chjfaebprn2barx7i9?playableId=tvs.sbd.1000464%3AMV000060720000"
         }
       ],
       "ar": null,
@@ -1202,7 +1220,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/b4155cc479f45b69bff08c8092937222"
+          "link": "https://app.roku.com/details/b4155cc479f45b69bff08c8092937222"
         },
         {
           "service": "fandango",
@@ -1248,18 +1266,11 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMGJlMGM3NDAtOWNhMy00MWExLWI2MzEtMDQ0ZDIzZDY5ZmQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "apple",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/dune/umc.cmc.7edgw5obp2gwx0xsyhla10zbc?playableId=tvs.sbd.9001%3A283648369",
-          "price": "USD14.99"
-        },
-        {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0P2VILG0ZV3399OWI3CSERZKL7?ref_=atv_dp",
-          "price": "USD4.99"
+          "price": "USD7.99"
         },
         {
           "service": "hbo",
@@ -1272,6 +1283,13 @@
           "type": "addon",
           "quality": "hd",
           "link": "https://www.hulu.com/movie/dune-c65403c7-0703-4209-8c46-8e7992fcb84c"
+        },
+        {
+          "service": "apple",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/dune/umc.cmc.7edgw5obp2gwx0xsyhla10zbc?playableId=tvs.sbd.9001%3A283648369",
+          "price": "USD7.99"
         },
         {
           "service": "prime",
@@ -1311,7 +1329,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/e20aa2bd3cb350e69cccb84f3bbbea58"
+          "link": "https://app.roku.com/details/e20aa2bd3cb350e69cccb84f3bbbea58"
         }
       ],
       "ar": null,
@@ -1356,6 +1374,12 @@
           "link": "https://therokuchannel.roku.com/details/dbcf273e63d85edbb9ac4208c95dde13"
         },
         {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/5cb0d3d8be01cb2b0e2671f6/"
+        },
+        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
@@ -1363,17 +1387,17 @@
         },
         {
           "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Flight-of-the-Intruder/33499",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
           "type": "buy",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Flight-of-the-Intruder/33499",
           "price": "USD14.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Flight-of-the-Intruder/33499",
+          "price": "USD3.99"
         },
         {
           "service": "mgmplus",
@@ -1404,20 +1428,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BY2QyOTU2ZTAtYmRkMC00NDVjLThlNWQtMmI0MWI4NDM3YmRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0T1QUG1BFXAALJ25D75U6JBMX9?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0T1QUG1BFXAALJ25D75U6JBMX9?ref_=atv_dp",
-          "price": "USD12.99"
-        },
-        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
@@ -1435,6 +1445,20 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Jakob-the-Liar/15438",
+          "price": "USD12.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0T1QUG1BFXAALJ25D75U6JBMX9?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0T1QUG1BFXAALJ25D75U6JBMX9?ref_=atv_dp",
           "price": "USD12.99"
         },
         {
@@ -1555,6 +1579,18 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BN2RlZTYwMjMtOWI5NS00YTU3LWI0YzctYTdmOWIxOTMwMjljXkEyXkFqcGc@._V1_SX300.jpg",
       "streaming_options": [
         {
+          "service": "hulu",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://www.hulu.com/movie/path-to-war-f12bf8af-160b-413a-8582-b4d56231eee3"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/7036047c1b095fd980f4607fdc8346ca"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "hd",
@@ -1562,23 +1598,11 @@
           "price": "USD9.99"
         },
         {
-          "service": "hulu",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://www.hulu.com/movie/path-to-war-f12bf8af-160b-413a-8582-b4d56231eee3"
-        },
-        {
           "service": "apple",
           "type": "buy",
           "quality": "sd",
           "link": "https://tv.apple.com/us/movie/path-to-war/umc.cmc.j03mcruu13wyp4gko9m75z99?playableId=tvs.sbd.9001%3A1077934360",
           "price": "USD7.99"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://app.roku.com/details/7036047c1b095fd980f4607fdc8346ca"
         },
         {
           "service": "hbo",
@@ -1637,37 +1661,37 @@
       "streaming_options": [
         {
           "service": "prime",
-          "type": "buy",
+          "type": "rent",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0QX0P4VRTNPGQN5Z0OGMQ5B75H?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Syriana/10938",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Syriana/10938",
           "price": "USD9.99"
         },
         {
           "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0QX0P4VRTNPGQN5Z0OGMQ5B75H?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Syriana/10938",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
           "type": "buy",
           "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Syriana/10938",
+          "link": "https://www.amazon.com/gp/video/detail/0QX0P4VRTNPGQN5Z0OGMQ5B75H?ref_=atv_dp",
           "price": "USD9.99"
         },
         {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/8f4c575d01ef58f5bd78a32792f1f6cb"
+          "link": "https://app.roku.com/details/8f4c575d01ef58f5bd78a32792f1f6cb"
         }
       ],
       "ar": null,
@@ -1699,11 +1723,17 @@
           "price": "USD19.99"
         },
         {
+          "service": "disney",
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://www.disneyplus.com/browse/entity-9f0b18c2-c619-4ea8-b5ea-c4c194e1590c"
+        },
+        {
           "service": "prime",
           "type": "buy",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0ICU9791W187NY3WPF41OPLMRE?ref_=atv_dp",
-          "price": "USD19.99"
+          "price": "USD9.99"
         },
         {
           "service": "fandango",
@@ -1718,13 +1748,6 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Mulan/134180",
           "price": "USD19.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ICU9791W187NY3WPF41OPLMRE?ref_=atv_dp",
-          "price": "USD3.99"
         },
         {
           "service": "disney",
@@ -1733,10 +1756,11 @@
           "link": "https://www.disneyplus.com/browse/entity-a89be7cf-d4a6-41e8-9e85-2040be26f401"
         },
         {
-          "service": "disney",
-          "type": "subscription",
+          "service": "prime",
+          "type": "rent",
           "quality": "uhd",
-          "link": "https://www.disneyplus.com/browse/entity-9f0b18c2-c619-4ea8-b5ea-c4c194e1590c"
+          "link": "https://www.amazon.com/gp/video/detail/0ICU9791W187NY3WPF41OPLMRE?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "apple",
@@ -1771,7 +1795,13 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/b69505d2fabe5b69b9c51cf7adaee795"
+          "link": "https://app.roku.com/details/b69505d2fabe5b69b9c51cf7adaee795"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0S3031CPPUTBEK0WB3Y3EZRZJE?ref_=atv_dp"
         },
         {
           "service": "apple",
@@ -1819,26 +1849,13 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/30c805e563ba50cc88d873b705b95e63"
+          "link": "https://app.roku.com/details/30c805e563ba50cc88d873b705b95e63"
         },
         {
           "service": "apple",
           "type": "rent",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/wargames/umc.cmc.4n8grrnb4vq7tgygwcd1cxzcq?playableId=tvs.sbd.9001%3A268643342",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
           "price": "USD3.99"
         },
         {
@@ -1854,6 +1871,20 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/WarGames/12857",
           "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD2.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD1.99"
         },
         {
           "service": "mgmplus",
@@ -1871,8 +1902,8 @@
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "plex",
@@ -1880,12 +1911,6 @@
           "quality": "hd",
           "link": "https://watch.plex.tv/movie/wargames-1983",
           "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "free",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp"
         },
         {
           "service": "apple",
@@ -1996,26 +2021,13 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/30c805e563ba50cc88d873b705b95e63"
+          "link": "https://app.roku.com/details/30c805e563ba50cc88d873b705b95e63"
         },
         {
           "service": "apple",
           "type": "rent",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/wargames/umc.cmc.4n8grrnb4vq7tgygwcd1cxzcq?playableId=tvs.sbd.9001%3A268643342",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
           "price": "USD3.99"
         },
         {
@@ -2031,6 +2043,20 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/WarGames/12857",
           "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD2.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD1.99"
         },
         {
           "service": "mgmplus",
@@ -2048,8 +2074,8 @@
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "plex",
@@ -2057,12 +2083,6 @@
           "quality": "hd",
           "link": "https://watch.plex.tv/movie/wargames-1983",
           "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "free",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp"
         },
         {
           "service": "apple",
@@ -2097,26 +2117,13 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/30c805e563ba50cc88d873b705b95e63"
+          "link": "https://app.roku.com/details/30c805e563ba50cc88d873b705b95e63"
         },
         {
           "service": "apple",
           "type": "rent",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/wargames/umc.cmc.4n8grrnb4vq7tgygwcd1cxzcq?playableId=tvs.sbd.9001%3A268643342",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
           "price": "USD3.99"
         },
         {
@@ -2132,6 +2139,20 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/WarGames/12857",
           "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD2.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD1.99"
         },
         {
           "service": "mgmplus",
@@ -2149,8 +2170,8 @@
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "plex",
@@ -2158,12 +2179,6 @@
           "quality": "hd",
           "link": "https://watch.plex.tv/movie/wargames-1983",
           "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "free",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0ODS7KYT07RKHD97QQV2KPH19H?ref_=atv_dp"
         },
         {
           "service": "apple",
@@ -2236,16 +2251,10 @@
         },
         {
           "service": "apple",
-          "type": "addon",
+          "type": "rent",
           "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/roaring-currents/umc.cmc.3w0txfczjpeo6erbtt3w70jne?playableId=tvs.sbd.1000547%3ACJAM100439"
-        },
-        {
-          "service": "apple",
-          "type": "buy",
-          "quality": "sd",
           "link": "https://tv.apple.com/us/movie/roaring-currents/umc.cmc.3w0txfczjpeo6erbtt3w70jne?playableId=tvs.sbd.9001%3A980291282",
-          "price": "USD13.99"
+          "price": "USD4.99"
         },
         {
           "service": "apple",
@@ -2256,10 +2265,16 @@
         },
         {
           "service": "apple",
-          "type": "rent",
+          "type": "addon",
           "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/roaring-currents/umc.cmc.3w0txfczjpeo6erbtt3w70jne?playableId=tvs.sbd.1000547%3ACJAM100439"
+        },
+        {
+          "service": "apple",
+          "type": "buy",
+          "quality": "sd",
           "link": "https://tv.apple.com/us/movie/roaring-currents/umc.cmc.3w0txfczjpeo6erbtt3w70jne?playableId=tvs.sbd.9001%3A980291282",
-          "price": "USD4.99"
+          "price": "USD13.99"
         },
         {
           "service": "roku",
@@ -2290,28 +2305,28 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTkzNDIxNzE5OF5BMl5BanBnXkFtZTgwODMxMTExNTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "amc",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.amcplus.com/movies/good-kill--1027080"
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/9afe09d19ee151308fc568c529b04b69"
         },
         {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/9afe09d19ee151308fc568c529b04b69"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/9afe09d19ee151308fc568c529b04b69"
+          "link": "https://app.roku.com/details/9afe09d19ee151308fc568c529b04b69"
         },
         {
           "service": "apple",
           "type": "addon",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/good-kill/umc.cmc.hs8ae6zbp9eixalisb9qy0k9?playableId=tvs.sbd.1000208%3AIFCENT_SF30275"
+        },
+        {
+          "service": "amc",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://watch.amcplus.com/interstitial/1035611"
         },
         {
           "service": "kanopy",
@@ -2351,13 +2366,13 @@
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp",
+          "price": "USD9.99"
         },
         {
           "service": "paramount",
           "type": "subscription",
-          "quality": "hd",
+          "quality": "sd",
           "link": "https://www.paramountplus.com/movies/video/UAhaBnkT1Lm68ZAFQx1CgMeXalb4vxwz/"
         },
         {
@@ -2371,12 +2386,6 @@
           "type": "addon",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?playableId=tvs.sbd.1000230%3AUAhaBnkT1Lm68ZAFQx1CgMeXalb4vxwz"
-        },
-        {
-          "service": "netflix",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.netflix.com/title/60000929"
         },
         {
           "service": "prime",
@@ -2414,6 +2423,25 @@
           "price": "USD16.99"
         },
         {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3127a26-c4a9-4dd0-9491-afdae2effd54"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp",
+          "price": "USD27.99"
+        },
+        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
@@ -2447,22 +2475,10 @@
         },
         {
           "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
           "type": "buy",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp",
-          "price": "USD16.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0SLKCWI3PB9AHXIJLISEBN7VBO?ref_=atv_dp",
+          "price": "USD34.99"
         },
         {
           "service": "prime",
@@ -2483,7 +2499,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?playableId=tvs.sbd.9001%3A397380075",
-          "price": "USD16.99"
+          "price": "USD4.99"
         }
       ],
       "ar": null,
@@ -2543,6 +2559,13 @@
         {
           "service": "prime",
           "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0O71Q601DCQR4Q4YUTOBEJDKXC?ref_=atv_dp",
+          "price": "USD0.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0R111D73AOFY2USP4SGO6X7O87?ref_=atv_dp",
           "price": "USD2.99"
@@ -2557,9 +2580,9 @@
         {
           "service": "prime",
           "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0O71Q601DCQR4Q4YUTOBEJDKXC?ref_=atv_dp",
-          "price": "USD0.99"
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0HZOZVPKCYAGKMFAV97KC9POCF?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "hulu",
@@ -2634,13 +2657,6 @@
           "link": "https://www.amazon.com/gp/video/detail/0HZOZVPKCYAGKMFAV97KC9POCF?ref_=atv_dp"
         },
         {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0HZOZVPKCYAGKMFAV97KC9POCF?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
           "service": "apple",
           "type": "rent",
           "quality": "hd",
@@ -2677,13 +2693,6 @@
       "streaming_options": [
         {
           "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0OB8QLDXYQ5ZCNEGFX1630GK5Z?ref_=atv_dp",
-          "price": "USD14.99"
-        },
-        {
-          "service": "prime",
           "type": "rent",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0OB8QLDXYQ5ZCNEGFX1630GK5Z?ref_=atv_dp",
@@ -2694,7 +2703,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0OB8QLDXYQ5ZCNEGFX1630GK5Z?ref_=atv_dp",
-          "price": "USD19.99"
+          "price": "USD4.99"
         },
         {
           "service": "fandango",
@@ -2910,12 +2919,6 @@
           "link": "https://app.roku.com/details/d613d386d93f5acab7ddcfee067c9ba7"
         },
         {
-          "service": "prime",
-          "type": "addon",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0SXIOGGJFO9WADHZIDKBWAR340?ref_=atv_dp"
-        },
-        {
           "service": "apple",
           "type": "rent",
           "quality": "hd",
@@ -2934,6 +2937,12 @@
           "type": "addon",
           "quality": "hd",
           "link": "https://www.hulu.com/movie/megan-leavey-c256c312-9b49-4f9e-a60c-3891c21828b5"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0SXIOGGJFO9WADHZIDKBWAR340?ref_=atv_dp"
         },
         {
           "service": "kanopy",
@@ -3070,6 +3079,20 @@
           "price": "USD3.99"
         },
         {
+          "service": "apple",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://tv.apple.com/us/movie/the-final-countdown/umc.cmc.9u7r5yaslaye2a1ylkprla9y?playableId=tvs.sbd.9001%3A1278426670",
+          "price": "USD9.99"
+        },
+        {
+          "service": "apple",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/the-final-countdown/umc.cmc.9u7r5yaslaye2a1ylkprla9y?playableId=tvs.sbd.9001%3A1278426670",
+          "price": "USD14.99"
+        },
+        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
@@ -3091,7 +3114,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/62d03c1e5c70310013cc8c53/details"
+          "link": "https://pluto.tv/us/movies/62d03c1e5c70310013cc8c53/"
         },
         {
           "service": "prime",
@@ -3139,20 +3162,6 @@
           "link": "https://play.xumo.com/free-movies/the-final-countdown/XM0EDF4C0EZBSP"
         },
         {
-          "service": "apple",
-          "type": "buy",
-          "quality": "sd",
-          "link": "https://tv.apple.com/us/movie/the-final-countdown/umc.cmc.9u7r5yaslaye2a1ylkprla9y?playableId=tvs.sbd.9001%3A1278426670",
-          "price": "USD9.99"
-        },
-        {
-          "service": "apple",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/the-final-countdown/umc.cmc.9u7r5yaslaye2a1ylkprla9y?playableId=tvs.sbd.9001%3A1278426670",
-          "price": "USD14.99"
-        },
-        {
           "service": "kanopy",
           "type": "subscription",
           "quality": "sd",
@@ -3193,13 +3202,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMWZiMjY3ZjgtYjM2NS00ZTE5LWJiZjgtZTBiZDY2MTc2MWVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0FO2OZA462L4UWHFV3HLCRTBIB?ref_=atv_dp",
-          "price": "USD12.99"
-        },
-        {
           "service": "fandango",
           "type": "rent",
           "quality": "hd",
@@ -3212,6 +3214,13 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0FO2OZA462L4UWHFV3HLCRTBIB?ref_=atv_dp",
           "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0FO2OZA462L4UWHFV3HLCRTBIB?ref_=atv_dp",
+          "price": "USD12.99"
         }
       ],
       "ar": null,
@@ -3237,44 +3246,44 @@
       "streaming_options": [
         {
           "service": "apple",
-          "type": "rent",
+          "type": "buy",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/fixed-bayonets/umc.cmc.6lfsid8oeuiekp2ur80od0lm2?playableId=tvs.sbd.9001%3A311596994",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0PZ26UAMWRAEBC71RCCEG8DRC1?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Fixed-Bayonets/69076",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Fixed-Bayonets/69076",
-          "price": "USD9.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0PZ26UAMWRAEBC71RCCEG8DRC1?ref_=atv_dp",
           "price": "USD9.99"
         },
         {
           "service": "apple",
-          "type": "buy",
+          "type": "rent",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/fixed-bayonets/umc.cmc.6lfsid8oeuiekp2ur80od0lm2?playableId=tvs.sbd.9001%3A311596994",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0PZ26UAMWRAEBC71RCCEG8DRC1?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Fixed-Bayonets/69076",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Fixed-Bayonets/69076",
+          "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0PZ26UAMWRAEBC71RCCEG8DRC1?ref_=atv_dp",
           "price": "USD9.99"
         }
       ],
@@ -3390,11 +3399,36 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWQ3Y2NiOGEtNjdmMS00ODI1LTk0ODktM2U3NjllNzlmZTkxXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/5bd3337867f34cef7af44774/"
+        },
+        {
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/67s1eQf84cHd_bSF11kiVBN9Rl0tBcMg/"
+        },
+        {
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0J2ZJL1J81NTCRE52CCMJBKX9F?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0J2ZJL1J81NTCRE52CCMJBKX9F?ref_=atv_dp",
+          "price": "USD5.66"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0J2ZJL1J81NTCRE52CCMJBKX9F?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0J2ZJL1J81NTCRE52CCMJBKX9F?ref_=atv_dp"
         },
         {
           "service": "fandango",
@@ -3420,8 +3454,8 @@
           "service": "prime",
           "type": "buy",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0J2ZJL1J81NTCRE52CCMJBKX9F?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0J2ZJL1J81NTCRE52CCMJBKX9F?ref_=atv_dp",
+          "price": "USD6.99"
         },
         {
           "service": "disney",
@@ -3450,16 +3484,10 @@
           "price": "USD5.99"
         },
         {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5bd3337867f34cef7af44774/details"
-        },
-        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/b675cb22c5e2579aa8fd1189c3362039"
+          "link": "https://app.roku.com/details/b675cb22c5e2579aa8fd1189c3362039"
         }
       ],
       "ar": null,
@@ -3541,20 +3569,6 @@
         },
         {
           "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0NQKDFPBPORHJRQEXOQPSCID1J?ref_=atv_dp",
-          "price": "USD1.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0NQKDFPBPORHJRQEXOQPSCID1J?ref_=atv_dp",
-          "price": "USD0.99"
-        },
-        {
-          "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0NQKDFPBPORHJRQEXOQPSCID1J?ref_=atv_dp",
@@ -3566,6 +3580,20 @@
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0NQKDFPBPORHJRQEXOQPSCID1J?ref_=atv_dp",
           "price": "USD2.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0NQKDFPBPORHJRQEXOQPSCID1J?ref_=atv_dp",
+          "price": "USD1.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0NQKDFPBPORHJRQEXOQPSCID1J?ref_=atv_dp",
+          "price": "USD0.99"
         }
       ],
       "ar": null,
@@ -3617,20 +3645,6 @@
           "link": "https://www.netflix.com/title/60000061"
         },
         {
-          "service": "prime",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0N0CRC2LHDIAEZ477BOUYR7XA9?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0N0CRC2LHDIAEZ477BOUYR7XA9?ref_=atv_dp",
-          "price": "USD12.99"
-        },
-        {
           "service": "fandango",
           "type": "rent",
           "quality": "uhd",
@@ -3643,6 +3657,20 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/The-Guns-of-Navarone/15916",
           "price": "USD13.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0N0CRC2LHDIAEZ477BOUYR7XA9?ref_=atv_dp",
+          "price": "USD12.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0N0CRC2LHDIAEZ477BOUYR7XA9?ref_=atv_dp",
+          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -3666,6 +3694,12 @@
       "plot": "Based on satirical short stories by Sir Arthur Conan Doyle about a vain, egotistical Etienne Gerard, a French brigadier serving during the Napoleonic Wars. He thinks he's the best soldier and lover that ever lived and intends to p...",
       "poster": "https://m.media-amazon.com/images/M/MV5BZDFjMGQ0OTItZWY2YS00MmE0LTliZDAtMzRiZjljOGYyYzg1XkEyXkFqcGdeQXVyMzg1ODEwNQ@@._V1_SX300.jpg",
       "streaming_options": [
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/3f58058b86ce53289ffe9de222fc9360"
+        },
         {
           "service": "tubi",
           "type": "free",
@@ -3703,15 +3737,8 @@
         {
           "service": "paramount",
           "type": "subscription",
-          "quality": "hd",
+          "quality": "sd",
           "link": "https://www.paramountplus.com/movies/video/6EBZOegEKE2E4svmjhQ4kIBNRI9y8eTq/"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0FM1O78Z3CKXE65XBXU2LT2IM8?ref_=atv_dp",
-          "price": "USD14.99"
         },
         {
           "service": "hoopla",
@@ -3739,30 +3766,17 @@
           "link": "https://tv.apple.com/us/movie/war-of-the-worlds/umc.cmc.5hnkwafey90ub95m8pxtaeb9t?playableId=tvs.sbd.1000230%3A6EBZOegEKE2E4svmjhQ4kIBNRI9y8eTq"
         },
         {
-          "service": "fandango",
-          "type": "free",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/War-of-the-Worlds/56366"
-        },
-        {
-          "service": "fandango",
+          "service": "prime",
           "type": "buy",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/War-of-the-Worlds/56366",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0FM1O78Z3CKXE65XBXU2LT2IM8?ref_=atv_dp",
           "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/War-of-the-Worlds/56366",
-          "price": "USD4.99"
         },
         {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/625ef985025eb50013a4cb42/details"
+          "link": "https://pluto.tv/us/movies/625ef985025eb50013a4cb42/"
         },
         {
           "service": "kanopy",
@@ -3788,7 +3802,27 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/7e1ca5701ac95260a28e0e5be55d861c"
+          "link": "https://app.roku.com/details/7e1ca5701ac95260a28e0e5be55d861c"
+        },
+        {
+          "service": "fandango",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/War-of-the-Worlds/56366"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/War-of-the-Worlds/56366",
+          "price": "USD4.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/War-of-the-Worlds/56366",
+          "price": "USD14.99"
         }
       ],
       "ar": null,
@@ -3848,6 +3882,13 @@
       "plot": "In 1944 Francoist Spain, an imaginative young girl meets a faun who tells her she's a princess and that she must prove her worthiness by completing three dangerous tasks.",
       "poster": "https://m.media-amazon.com/images/M/MV5BOTc1NTAxMWItMWFlNy00MmU2LTkwMTMtNzMwOTg5OTQ5YTFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
       "streaming_options": [
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0ILGC61L37QDLPE8NOY3NBA0RT?ref_=atv_dp",
+          "price": "USD6.99"
+        },
         {
           "service": "prime",
           "type": "buy",
@@ -3921,16 +3962,16 @@
         {
           "service": "prime",
           "type": "rent",
-          "quality": "sd",
+          "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0QX0P3UN29J36Y25PDUOFZLCHG?ref_=atv_dp",
-          "price": "USD2.99"
+          "price": "USD3.99"
         },
         {
           "service": "prime",
           "type": "rent",
-          "quality": "hd",
+          "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0QX0P3UN29J36Y25PDUOFZLCHG?ref_=atv_dp",
-          "price": "USD3.99"
+          "price": "USD2.99"
         },
         {
           "service": "prime",
@@ -4125,7 +4166,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5ea322a7d427aa001a925a67/details"
+          "link": "https://pluto.tv/us/movies/5ea322a7d427aa001a925a67/"
         }
       ],
       "ar": null,
@@ -4150,16 +4191,22 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODg0NjdiN2UtZWY3MS00M2JmLTg1MDAtY2ZiNzNiMzAzYWFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "paramount",
-          "type": "subscription",
-          "quality": "hd",
-          "link": "https://www.paramountplus.com/movies/video/gW2V0ScOaXETiCiMIfSLFxZf8xWudTGB/"
-        },
-        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0R1X96IP4EDZWJOSEWUV05JUAW?ref_=atv_dp"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/626037dc4a1dfc0013ff7d6e/"
+        },
+        {
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/gW2V0ScOaXETiCiMIfSLFxZf8xWudTGB/"
         },
         {
           "service": "hulu",
@@ -4199,7 +4246,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0R1X96IP4EDZWJOSEWUV05JUAW?ref_=atv_dp",
-          "price": "USD14.99"
+          "price": "USD6.99"
         },
         {
           "service": "disney",
@@ -4212,20 +4259,6 @@
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.kanopy.com/en/product/12998056"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0PHF8YASVSVJJU2FJMQFLPNMHF?ref_=atv_dp",
-          "price": "USD2.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0PHF8YASVSVJJU2FJMQFLPNMHF?ref_=atv_dp",
-          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -4313,16 +4346,22 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNzBjYjk0MDMtNmUyYi00MjJlLWEwZmMtMGZlYWI1OTEwMjdkXkEyXkFqcGc@._V1_QL75_UX380_CR0,13,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/654aa558e2a2d8001a50139a/details"
-        },
-        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/3b2596c3e0f35f3487ebc4550cee459e"
+          "link": "https://app.roku.com/details/3b2596c3e0f35f3487ebc4550cee459e"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0KLR6CPFRK50RR5VO0J1GZYRHJ?ref_=atv_dp"
+        },
+        {
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/fVj4yquSJ7dDYQOoYcXQFAym0xTqVwQd/"
         },
         {
           "service": "fandango",
@@ -4332,10 +4371,25 @@
           "price": "USD7.99"
         },
         {
-          "service": "plutotv",
-          "type": "free",
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0KLR6CPFRK50RR5VO0J1GZYRHJ?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0KLR6CPFRK50RR5VO0J1GZYRHJ?ref_=atv_dp",
+          "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5dae564217a24faaaba05c62/details"
+          "link": "https://www.amazon.com/gp/video/detail/0KLR6CPFRK50RR5VO0J1GZYRHJ?ref_=atv_dp",
+          "price": "USD7.99"
         },
         {
           "service": "fandango",
@@ -4350,6 +4404,18 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Rambo-3/7017",
           "price": "USD12.99"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/gsa/on-demand/movies/654aa558e2a2d8001a50139a/details"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/gsa/on-demand/movies/5dae564217a24faaaba05c62/details"
         }
       ],
       "ar": null,
@@ -4377,7 +4443,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/d575f1f2119e59328ed9f1d6b6bca5d4"
+          "link": "https://app.roku.com/details/d575f1f2119e59328ed9f1d6b6bca5d4"
         },
         {
           "service": "prime",
@@ -4392,17 +4458,16 @@
           "link": "https://pluto.tv/gsa/on-demand/movies/64b95be463158100132f7d34/details"
         },
         {
+          "service": "kanopy",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.kanopy.com/en/product/14677430"
+        },
+        {
           "service": "tubi",
           "type": "free",
           "quality": "hd",
           "link": "https://tubitv.com/movies/100007995/k-19-the-widowmaker"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
-          "price": "USD12.99"
         },
         {
           "service": "prime",
@@ -4425,43 +4490,10 @@
           "price": "USD9.99"
         },
         {
-          "service": "prime",
-          "type": "addon",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
-          "price": "USD2.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
           "service": "roku",
           "type": "free",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/d575f1f2119e59328ed9f1d6b6bca5d4"
-        },
-        {
-          "service": "prime",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1b106e47-d277-4f70-8a85-7e7c4a35c835"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://app.roku.com/details/d575f1f2119e59328ed9f1d6b6bca5d4"
         },
         {
           "service": "fandango",
@@ -4490,10 +4522,44 @@
           "link": "https://www.peacocktv.com/watch/asset/movies/k-19-the-widowmaker/53728148-951c-378e-aa98-621e11584cef"
         },
         {
-          "service": "kanopy",
+          "service": "prime",
           "type": "subscription",
           "quality": "sd",
-          "link": "https://www.kanopy.com/en/product/14677430"
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1b106e47-d277-4f70-8a85-7e7c4a35c835"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
+          "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
+          "price": "USD12.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
+          "price": "USD2.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0GRAH76QXMWL8UGPBT73UCZ86T?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "peacock",
@@ -4687,6 +4753,12 @@
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0FQ8NGM3VNCYN5H3WG0GTIABBQ?ref_=atv_dp",
           "price": "USD1.99"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/1440125f61265cf691ef9252185954c4"
         }
       ],
       "ar": null,
@@ -4724,6 +4796,25 @@
           "link": "https://tv.apple.com/us/movie/a-bridge-too-far/umc.cmc.351j5o9jehlo5me9kfc29anvt?playableId=tvs.sbd.1000185%3AMV000108170000"
         },
         {
+          "service": "prime",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp",
+          "price": "USD14.99"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "hd",
@@ -4734,7 +4825,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5ff7dc08926015001311d11f/details"
+          "link": "https://pluto.tv/us/movies/5ff7dc08926015001311d11f/"
         },
         {
           "service": "prime",
@@ -4742,12 +4833,6 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp",
           "price": "USD3.99"
-        },
-        {
-          "service": "mgmplus",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.mgmplus.com/movie/a-bridge-too-far-1977"
         },
         {
           "service": "plex",
@@ -4760,7 +4845,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/89bfa5a22c6d5133a3ceeb4e75d90ee9"
+          "link": "https://app.roku.com/details/89bfa5a22c6d5133a3ceeb4e75d90ee9"
         },
         {
           "service": "kanopy",
@@ -4769,23 +4854,10 @@
           "link": "https://www.kanopy.com/en/product/11814731"
         },
         {
-          "service": "prime",
-          "type": "free",
+          "service": "mgmplus",
+          "type": "subscription",
           "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0U8Q37H1DECIF45L17UWHQ2P4E?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://www.mgmplus.com/movie/a-bridge-too-far-1977"
         },
         {
           "service": "tubi",
@@ -4797,7 +4869,7 @@
           "service": "roku",
           "type": "free",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/89bfa5a22c6d5133a3ceeb4e75d90ee9"
+          "link": "https://app.roku.com/details/89bfa5a22c6d5133a3ceeb4e75d90ee9"
         }
       ],
       "ar": null,
@@ -4825,28 +4897,33 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/f47c5adae4565a60a969592739e99015"
+          "link": "https://app.roku.com/details/f47c5adae4565a60a969592739e99015"
+        },
+        {
+          "service": "apple",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/rocky-iv/umc.cmc.59frzuu5jxxcr29ydegryu87i?playableId=tvs.sbd.9001%3A278077103",
+          "price": "USD3.99"
         },
         {
           "service": "prime",
-          "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OUFIL4U3LN21ZA9FOUXQ7T5FA?ref_=atv_dp",
-          "price": "USD1.99"
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a3aac49c-cff1-4ecb-891e-ff3fb86d5fb6"
         },
         {
           "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OUFIL4U3LN21ZA9FOUXQ7T5FA?ref_=atv_dp",
-          "price": "USD2.99"
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0OUFIL4U3LN21ZA9FOUXQ7T5FA?ref_=atv_dp"
         },
         {
           "service": "prime",
           "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OUFIL4U3LN21ZA9FOUXQ7T5FA?ref_=atv_dp",
-          "price": "USD3.99"
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0OUFIL4U3LN21ZA9FOUXQ7T5FA?ref_=atv_dp",
+          "price": "USD14.99"
         },
         {
           "service": "fandango",
@@ -4854,6 +4931,13 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Rocky-IV/140323",
           "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0OUFIL4U3LN21ZA9FOUXQ7T5FA?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "hbo",
@@ -4867,13 +4951,6 @@
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/rocky-iv/umc.cmc.59frzuu5jxxcr29ydegryu87i?playableId=tvs.sbd.9001%3A278077103",
           "price": "USD14.99"
-        },
-        {
-          "service": "apple",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/rocky-iv/umc.cmc.59frzuu5jxxcr29ydegryu87i?playableId=tvs.sbd.9001%3A278077103",
-          "price": "USD3.99"
         },
         {
           "service": "plex",
@@ -4967,7 +5044,7 @@
           "service": "roku",
           "type": "free",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/a131f826b6ee5859a82581ab380b5790"
+          "link": "https://app.roku.com/details/a131f826b6ee5859a82581ab380b5790"
         },
         {
           "service": "fandango",
@@ -5012,12 +5089,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDI0MDBhMDEtYjUyYy00OTZjLTg2MWYtMmE0OTJmNTY0N2VjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5d24d164f55a8b137789813d/details"
-        },
-        {
           "service": "apple",
           "type": "rent",
           "quality": "hd",
@@ -5031,11 +5102,10 @@
           "link": "https://tv.apple.com/us/movie/hamburger-hill/umc.cmc.5jxtukqc7xvlxy0uh2oyap1qx?playableId=tvs.sbd.1000230%3A6Ii8rRdajId2HkgCuYwQN9IwFtXv2ktS"
         },
         {
-          "service": "fandango",
-          "type": "rent",
+          "service": "paramount",
+          "type": "subscription",
           "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Hamburger-Hill/7181",
-          "price": "USD3.99"
+          "link": "https://www.paramountplus.com/movies/video/6Ii8rRdajId2HkgCuYwQN9IwFtXv2ktS/"
         },
         {
           "service": "prime",
@@ -5051,16 +5121,29 @@
           "price": "USD3.99"
         },
         {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Hamburger-Hill/7181",
+          "price": "USD3.99"
+        },
+        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/33d6230a3fc655db84f1ab8d238d1754"
+          "link": "https://app.roku.com/details/33d6230a3fc655db84f1ab8d238d1754"
         },
         {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/6a149acd0eeacb37230ad7c7/details"
+          "link": "https://pluto.tv/us/movies/6a149acd0eeacb37230ad7c7/"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/5d24d164f55a8b137789813d/"
         }
       ],
       "ar": null,
@@ -5152,13 +5235,6 @@
           "price": "USD3.99"
         },
         {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Major-Dundee/49233",
-          "price": "USD13.99"
-        },
-        {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
@@ -5171,6 +5247,13 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0LNIICI8FLPB33ADDYAPYM8GTB?ref_=atv_dp",
           "price": "USD12.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Major-Dundee/49233",
+          "price": "USD13.99"
         }
       ],
       "ar": null,
@@ -5213,7 +5296,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0I5L76ONQJ9VF3SUGEAK3E0KMN?ref_=atv_dp",
-          "price": "USD9.99"
+          "price": "USD4.99"
         },
         {
           "service": "prime",
@@ -5325,6 +5408,13 @@
         {
           "service": "prime",
           "type": "buy",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0K66R1MI9RUF7QL3R5PE7IP6GI?ref_=atv_dp",
+          "price": "USD14.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0ND72BM9TNS6D7CIUXL9G11W93?ref_=atv_dp",
           "price": "USD19.99"
@@ -5350,10 +5440,17 @@
           "price": "USD3.99"
         },
         {
-          "service": "apple",
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0K66R1MI9RUF7QL3R5PE7IP6GI?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
           "type": "buy",
           "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/captain-america-the-first-avenger/umc.cmc.621ts42h8b35wrzkmdlqiozsw?playableId=tvs.sbd.9001%3A689184559",
+          "link": "https://www.amazon.com/gp/video/detail/0K66R1MI9RUF7QL3R5PE7IP6GI?ref_=atv_dp",
           "price": "USD19.99"
         },
         {
@@ -5362,6 +5459,13 @@
           "quality": "sd",
           "link": "https://tv.apple.com/us/movie/captain-america-the-first-avenger/umc.cmc.621ts42h8b35wrzkmdlqiozsw?playableId=tvs.sbd.9001%3A689184559",
           "price": "USD14.99"
+        },
+        {
+          "service": "apple",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/captain-america-the-first-avenger/umc.cmc.621ts42h8b35wrzkmdlqiozsw?playableId=tvs.sbd.9001%3A689184559",
+          "price": "USD19.99"
         }
       ],
       "ar": null,
@@ -5399,22 +5503,22 @@
           "link": "https://pluto.tv/gsa/on-demand/movies/5a591b472aee82cc6ec114f7/details"
         },
         {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/67918385452e560013123a3e/"
+        },
+        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/6b252dd6a9c9509e8e489a948fb4cc69"
+          "link": "https://app.roku.com/details/6b252dd6a9c9509e8e489a948fb4cc69"
         },
         {
           "service": "kanopy",
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.kanopy.com/en/product/15910664"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0KQNOEBG5Y3TK51YZRH3883MKA?ref_=atv_dp"
         },
         {
           "service": "prime",
@@ -5447,6 +5551,12 @@
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.hoopladigital.com/movie/18728167"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0KQNOEBG5Y3TK51YZRH3883MKA?ref_=atv_dp"
         },
         {
           "service": "prime",
@@ -5484,7 +5594,7 @@
           "type": "rent",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0KQNOEBG5Y3TK51YZRH3883MKA?ref_=atv_dp",
-          "price": "USD5.66"
+          "price": "USD5.99"
         },
         {
           "service": "apple",
@@ -5497,7 +5607,7 @@
           "service": "roku",
           "type": "free",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/6b252dd6a9c9509e8e489a948fb4cc69"
+          "link": "https://app.roku.com/details/6b252dd6a9c9509e8e489a948fb4cc69"
         }
       ],
       "ar": null,
@@ -5564,6 +5674,12 @@
           "price": "USD3.99"
         },
         {
+          "service": "apple",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/the-bridge-at-remagen/umc.cmc.632p3r2kam8ti5xmfv8c37485?playableId=tvs.sbd.1000185%3AMV000013020000"
+        },
+        {
           "service": "tubi",
           "type": "free",
           "quality": "hd",
@@ -5584,6 +5700,18 @@
           "price": "USD14.99"
         },
         {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/9fded79a4b6c516cb4ce3e4d6f1731d0"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0HON7LKC3HGAEVUN0KBOHGGEK4?ref_=atv_dp"
+        },
+        {
           "service": "fandango",
           "type": "rent",
           "quality": "hd",
@@ -5598,28 +5726,10 @@
           "price": "USD14.99"
         },
         {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/9fded79a4b6c516cb4ce3e4d6f1731d0"
-        },
-        {
           "service": "mgmplus",
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.mgmplus.com/movie/the-bridge-at-remagen-1969"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0HON7LKC3HGAEVUN0KBOHGGEK4?ref_=atv_dp"
-        },
-        {
-          "service": "apple",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/the-bridge-at-remagen/umc.cmc.632p3r2kam8ti5xmfv8c37485?playableId=tvs.sbd.1000185%3AMV000013020000"
         }
       ],
       "ar": null,
@@ -5649,13 +5759,6 @@
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/eye-in-the-sky/umc.cmc.6mafui3eidxonu3fx5t7za0rm?playableId=tvs.sbd.9001%3A6784759423",
           "price": "USD14.99"
-        },
-        {
-          "service": "apple",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/eye-in-the-sky/umc.cmc.6mafui3eidxonu3fx5t7za0rm?playableId=tvs.sbd.9001%3A6784759423",
-          "price": "USD4.99"
         },
         {
           "service": "prime",
@@ -5701,6 +5804,13 @@
           "type": "rent",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0HLYE7YU4ZSBLJKHDZ8VRYOA0Z?ref_=atv_dp",
+          "price": "USD4.99"
+        },
+        {
+          "service": "apple",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/eye-in-the-sky/umc.cmc.6mafui3eidxonu3fx5t7za0rm?playableId=tvs.sbd.9001%3A6784759423",
           "price": "USD4.99"
         }
       ],
@@ -5764,7 +5874,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0TMIV0E967R4D81FXCQUOIYM1K?ref_=atv_dp",
-          "price": "USD4.99"
+          "price": "USD9.99"
         },
         {
           "service": "prime",
@@ -5832,17 +5942,17 @@
       "streaming_options": [
         {
           "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Mouse-That-Roared/34031",
-          "price": "USD13.99"
-        },
-        {
-          "service": "fandango",
           "type": "rent",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/The-Mouse-That-Roared/34031",
           "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/The-Mouse-That-Roared/34031",
+          "price": "USD13.99"
         }
       ],
       "ar": null,
@@ -5867,6 +5977,13 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTQ4OTUyNzcwN15BMl5BanBnXkFtZTcwMTQ1NDE3OA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327",
+          "price": "USD3.99"
+        },
+        {
           "service": "prime",
           "type": "addon",
           "quality": "uhd",
@@ -5878,33 +5995,6 @@
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0HK9XQB5FFVNQMZVSAVDGTZKSO?ref_=atv_dp",
           "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "free",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327",
-          "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327",
-          "price": "USD13.99"
         },
         {
           "service": "plex",
@@ -5931,7 +6021,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0RUMZZ179LPFDGLAZMX92GY43C?ref_=atv_dp",
-          "price": "USD16.99"
+          "price": "USD6.99"
         },
         {
           "service": "prime",
@@ -5945,14 +6035,14 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0HK9XQB5FFVNQMZVSAVDGTZKSO?ref_=atv_dp",
-          "price": "USD14.99"
+          "price": "USD6.99"
         },
         {
           "service": "apple",
           "type": "buy",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/zero-dark-thirty/umc.cmc.5ndybc5g6f3yoasfs6bf8jg6x?playableId=tvs.sbd.9001%3A596004876",
-          "price": "USD14.99"
+          "price": "USD6.99"
         },
         {
           "service": "apple",
@@ -5960,6 +6050,19 @@
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/zero-dark-thirty/umc.cmc.5ndybc5g6f3yoasfs6bf8jg6x?playableId=tvs.sbd.9001%3A596004876",
           "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327",
+          "price": "USD6.99"
+        },
+        {
+          "service": "fandango",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Zero-Dark-Thirty/396327"
         }
       ],
       "ar": null,
@@ -5984,12 +6087,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/9a06b202a745519f84420985251cd665"
-        },
-        {
           "service": "kanopy",
           "type": "subscription",
           "quality": "sd",
@@ -5998,7 +6095,7 @@
         {
           "service": "paramount",
           "type": "subscription",
-          "quality": "hd",
+          "quality": "sd",
           "link": "https://www.paramountplus.com/movies/video/KmuI_yr5UX6nGe_HR0mnkb_vAAVdE3tG/"
         },
         {
@@ -6008,10 +6105,70 @@
           "link": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?playableId=tvs.sbd.1000230%3AKmuI_yr5UX6nGe_HR0mnkb_vAAVdE3tG"
         },
         {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/9a06b202a745519f84420985251cd665"
+        },
+        {
           "service": "hulu",
           "type": "addon",
           "quality": "hd",
           "link": "https://www.hulu.com/movie/forrest-gump-736e863a-9fa4-489a-a7f4-1cc06e57fde7"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Forrest-Gump/22436",
+          "price": "USD4.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Forrest-Gump/22436",
+          "price": "USD16.99"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0H8IJ93FXT2XX23QULK00NS7NB?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0H8IJ93FXT2XX23QULK00NS7NB?ref_=atv_dp",
+          "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0H8IJ93FXT2XX23QULK00NS7NB?ref_=atv_dp",
+          "price": "USD19.99"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/629ff609cb032400134d42bc/"
+        },
+        {
+          "service": "apple",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?playableId=tvs.sbd.9001%3A314029341",
+          "price": "USD16.99"
+        },
+        {
+          "service": "apple",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?playableId=tvs.sbd.9001%3A314029341",
+          "price": "USD4.99"
         },
         {
           "service": "plex",
@@ -6019,60 +6176,6 @@
           "quality": "hd",
           "link": "https://watch.plex.tv/movie/forrest-gump-1994",
           "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Forrest-Gump/22436",
-          "price": "USD4.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Forrest-Gump/22436",
-          "price": "USD16.99"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0H8IJ93FXT2XX23QULK00NS7NB?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0H8IJ93FXT2XX23QULK00NS7NB?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0H8IJ93FXT2XX23QULK00NS7NB?ref_=atv_dp",
-          "price": "USD16.99"
-        },
-        {
-          "service": "apple",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?playableId=tvs.sbd.9001%3A314029341",
-          "price": "USD16.99"
-        },
-        {
-          "service": "apple",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?playableId=tvs.sbd.9001%3A314029341",
-          "price": "USD4.99"
-        },
-        {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/629ff609cb032400134d42bc/details"
         }
       ],
       "ar": null,
@@ -6255,6 +6358,12 @@
           "link": "https://www.amazon.com/gp/video/detail/0SMX4BQSI05LIUZ5Y8DXI4MZ4N?ref_=atv_dp"
         },
         {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dca258fe-5fc0-4ac1-b639-3dfa6c1e8fe2"
+        },
+        {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
@@ -6283,32 +6392,52 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMjQ1NjM3MTUxNV5BMl5BanBnXkFtZTgwMDc5MTY5OTE@._V1_QL75_UX380_CR0,12,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0SJRCVTNQIVC1M3U7EIJQHBT0M?ref_=atv_dp",
+          "price": "USD5.00"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Hacksaw-Ridge/836699",
+          "price": "USD5.99"
+        },
+        {
           "service": "fandango",
           "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Hacksaw-Ridge/836699",
+          "price": "USD5.00"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0SJRCVTNQIVC1M3U7EIJQHBT0M?ref_=atv_dp",
+          "price": "USD5.00"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0SJRCVTNQIVC1M3U7EIJQHBT0M?ref_=atv_dp"
+        },
+        {
+          "service": "apple",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/hacksaw-ridge/umc.cmc.62aqgczvqwoqyzv1vwv8er5wr?playableId=tvs.sbd.9001%3A1168450249",
+          "price": "USD5.99"
+        },
+        {
+          "service": "apple",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/hacksaw-ridge/umc.cmc.62aqgczvqwoqyzv1vwv8er5wr?playableId=tvs.sbd.9001%3A1168450249",
           "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Hacksaw-Ridge/836699",
-          "price": "USD5.99"
-        },
-        {
-          "service": "apple",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/hacksaw-ridge/umc.cmc.62aqgczvqwoqyzv1vwv8er5wr?playableId=tvs.sbd.9001%3A1168450249",
-          "price": "USD4.99"
-        },
-        {
-          "service": "apple",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/hacksaw-ridge/umc.cmc.62aqgczvqwoqyzv1vwv8er5wr?playableId=tvs.sbd.9001%3A1168450249",
-          "price": "USD5.99"
         }
       ],
       "ar": null,
@@ -6355,9 +6484,58 @@
         {
           "service": "prime",
           "type": "rent",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0RY6SGVRJFUV1X7T9GVIJN85NX?ref_=atv_dp",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0TISNMO3ASUZ6SXEKBCLZZ2UM0?ref_=atv_dp",
           "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0TISNMO3ASUZ6SXEKBCLZZ2UM0?ref_=atv_dp",
+          "price": "USD14.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/The-Patriot/16602",
+          "price": "USD14.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/The-Patriot/16602",
+          "price": "USD3.99"
+        },
+        {
+          "service": "plex",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/the-patriot-2000",
+          "price": "USD3.99"
+        },
+        {
+          "service": "plex",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/the-patriot-2000",
+          "price": "USD14.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/The-Patriot-Extended-Edition/442101",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/The-Patriot-Extended-Edition/442101",
+          "price": "USD14.99"
         },
         {
           "service": "prime",
@@ -6366,46 +6544,11 @@
           "link": "https://www.amazon.com/gp/video/detail/0RY6SGVRJFUV1X7T9GVIJN85NX?ref_=atv_dp"
         },
         {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Patriot/16602",
-          "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
+          "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Patriot/16602",
+          "link": "https://www.amazon.com/gp/video/detail/0RY6SGVRJFUV1X7T9GVIJN85NX?ref_=atv_dp",
           "price": "USD3.99"
-        },
-        {
-          "service": "plex",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/the-patriot-2000",
-          "price": "USD3.99"
-        },
-        {
-          "service": "plex",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/the-patriot-2000",
-          "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Patriot-Extended-Edition/442101",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Patriot-Extended-Edition/442101",
-          "price": "USD14.99"
         },
         {
           "service": "apple",
@@ -6470,20 +6613,6 @@
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/the-ottoman-lieutenant/umc.cmc.muge3gwvv3v8e3663x3111rx?playableId=tvs.sbd.9001%3A1224283685",
           "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0KZZ7GR55SOMLUY8QJBS2GQD4D?ref_=atv_dp",
-          "price": "USD2.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0KZZ7GR55SOMLUY8QJBS2GQD4D?ref_=atv_dp",
-          "price": "USD9.99"
         },
         {
           "service": "prime",
@@ -6637,7 +6766,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/4307ad7113df52bcb500097f731baa1d"
+          "link": "https://app.roku.com/details/4307ad7113df52bcb500097f731baa1d"
         },
         {
           "service": "prime",
@@ -6722,6 +6851,13 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOGNhMjg2ZjgtYzk4Ni00MTViLTg1MmUtYzM2MDZiYjZlMmU3XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "plex",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/raiders-of-the-lost-ark-1981",
+          "price": "USD3.99"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "uhd",
@@ -6750,10 +6886,9 @@
         },
         {
           "service": "prime",
-          "type": "buy",
+          "type": "addon",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FCW8KT35VMPVPYAGZCZA2NSW7?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0FCW8KT35VMPVPYAGZCZA2NSW7?ref_=atv_dp"
         },
         {
           "service": "hulu",
@@ -6765,21 +6900,14 @@
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FCW8KT35VMPVPYAGZCZA2NSW7?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0FCW8KT35VMPVPYAGZCZA2NSW7?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/644971e71a5081001a13e9f7/details"
-        },
-        {
-          "service": "plex",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/raiders-of-the-lost-ark-1981",
-          "price": "USD3.99"
+          "link": "https://pluto.tv/us/movies/644971e71a5081001a13e9f7/"
         },
         {
           "service": "roku",
@@ -6805,6 +6933,19 @@
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/indiana-jones-and-the-raiders-of-the-lost-ark/umc.cmc.askk2uyh039pu6ik4h8kv4dn?playableId=tvs.sbd.9001%3A548593580",
           "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.036b28e6-8fb2-44fc-838c-eee8881bcc07"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0FCW8KT35VMPVPYAGZCZA2NSW7?ref_=atv_dp",
+          "price": "USD4.99"
         }
       ],
       "ar": null,
@@ -6864,12 +7005,6 @@
         },
         {
           "service": "prime",
-          "type": "addon",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0KNTEYSSUKX051ODPRRYL0QXO8?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
           "type": "rent",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0RZI3XJ88VOEPPPGPSJWNQYQ07?ref_=atv_dp",
@@ -6883,6 +7018,12 @@
           "price": "USD9.99"
         },
         {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0KNTEYSSUKX051ODPRRYL0QXO8?ref_=atv_dp"
+        },
+        {
           "service": "kanopy",
           "type": "subscription",
           "quality": "sd",
@@ -6894,6 +7035,12 @@
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0RZI3XJ88VOEPPPGPSJWNQYQ07?ref_=atv_dp",
           "price": "USD7.99"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/6aea59617102b85b829dd869/"
         }
       ],
       "ar": null,
@@ -6998,17 +7145,24 @@
           "price": "USD14.99"
         },
         {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0KL60NK3XKKAJFDCE253E5V5JZ?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5f50317b3bb7850013d31885/details"
+          "link": "https://pluto.tv/us/movies/5f50317b3bb7850013d31885/"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0KL60NK3XKKAJFDCE253E5V5JZ?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0KL60NK3XKKAJFDCE253E5V5JZ?ref_=atv_dp",
+          "price": "USD14.99"
         },
         {
           "service": "hoopla",
@@ -7020,8 +7174,8 @@
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0KL60NK3XKKAJFDCE253E5V5JZ?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0KL60NK3XKKAJFDCE253E5V5JZ?ref_=atv_dp",
+          "price": "USD5.66"
         },
         {
           "service": "kanopy",
@@ -7074,13 +7228,6 @@
       "streaming_options": [
         {
           "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0RJ3XB26W99EN2DH9FG3Z3Q0N7?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
           "type": "buy",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0RJ3XB26W99EN2DH9FG3Z3Q0N7?ref_=atv_dp",
@@ -7102,7 +7249,14 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/59a5b61f4a35424b2c00c68c/details"
+          "link": "https://pluto.tv/us/movies/59a5b61f4a35424b2c00c68c/"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0RJ3XB26W99EN2DH9FG3Z3Q0N7?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "prime",
@@ -7130,7 +7284,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/the-hurt-locker/umc.cmc.6najrut5gmpwewajtuzo2v7m?playableId=tvs.sbd.9001%3A344081076",
-          "price": "USD14.99"
+          "price": "USD4.99"
         },
         {
           "service": "apple",
@@ -7333,14 +7487,7 @@
           "type": "buy",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0NEBNASJFEMNLZ1HZ905MBMDYY?ref_=atv_dp",
-          "price": "USD4.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0NEBNASJFEMNLZ1HZ905MBMDYY?ref_=atv_dp",
-          "price": "USD3.99"
+          "price": "USD11.99"
         },
         {
           "service": "fandango",
@@ -7355,6 +7502,13 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Crash-Dive/898436",
           "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0NEBNASJFEMNLZ1HZ905MBMDYY?ref_=atv_dp",
+          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -7379,11 +7533,29 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZTg0NmRjNTgtMjI1Mi00Y2ZmLWE1NDgtOWQzZTkxNzg0YjM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,5,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "xumoplay",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://play.xumo.com/free-movies/redbad/XM0RSB37ETLRE7"
+        },
+        {
+          "service": "tubi",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://tubitv.com/movies/565878/redbad"
+        },
+        {
           "service": "prime",
           "type": "buy",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0G0ZDQ5M95JIRK3HQH9CRUFN8T?ref_=atv_dp",
           "price": "USD5.99"
+        },
+        {
+          "service": "roku",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/32be8e5407d256a88d13edcc573187c8"
         },
         {
           "service": "prime",
@@ -7412,12 +7584,6 @@
           "price": "USD9.99"
         },
         {
-          "service": "roku",
-          "type": "free",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/32be8e5407d256a88d13edcc573187c8"
-        },
-        {
           "service": "apple",
           "type": "buy",
           "quality": "sd",
@@ -7428,13 +7594,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/6966a879287ec44e14274926/details"
-        },
-        {
-          "service": "xumoplay",
-          "type": "free",
-          "quality": "hd",
-          "link": "https://play.xumo.com/free-movies/redbad/XM0RSB37ETLRE7"
+          "link": "https://pluto.tv/us/movies/6966a879287ec44e14274926/"
         },
         {
           "service": "plex",
@@ -7455,12 +7615,6 @@
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/redbad-754-ad/umc.cmc.4k2grpz1m3xpuemsrifhgfm4g?playableId=tvs.sbd.9001%3A1574218403",
           "price": "USD3.99"
-        },
-        {
-          "service": "tubi",
-          "type": "free",
-          "quality": "hd",
-          "link": "https://tubitv.com/movies/565878/redbad"
         }
       ],
       "ar": null,
@@ -7547,7 +7701,7 @@
       "year": "2017",
       "imdb_id": "tt4555426",
       "imdb_rating": "7.4",
-      "imdb_votes": "246,264",
+      "imdb_votes": "247,763",
       "imdb_url": "https://www.imdb.com/title/tt4555426",
       "runtime": "125 min",
       "genre": "Biography, Drama, History",
@@ -7570,17 +7724,17 @@
         },
         {
           "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0QST6OES18PO3E3APHYFT4SBFI?ref_=atv_dp",
-          "price": "USD12.99"
-        },
-        {
-          "service": "prime",
           "type": "rent",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0QST6OES18PO3E3APHYFT4SBFI?ref_=atv_dp",
           "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0QST6OES18PO3E3APHYFT4SBFI?ref_=atv_dp",
+          "price": "USD12.99"
         },
         {
           "service": "apple",
@@ -7612,24 +7766,31 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTE0Mjg4MTMwMDZeQTJeQWpwZ15BbWU4MDAwMDQ1ODAy._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "hulu",
-          "type": "addon",
+          "service": "paramount",
+          "type": "subscription",
           "quality": "hd",
-          "link": "https://www.hulu.com/movie/dunkirk-ea2ce48b-b1a0-4efc-a484-a7ec1415cf5e"
+          "link": "https://www.paramountplus.com/movies/video/ALVE01KWJ2ACMGEVHTE99VMCEJGHQE/"
+        },
+        {
+          "service": "apple",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/dunkirk/umc.cmc.92rtp3fxthxcj84etmv1ymj5?playableId=tvs.sbd.9001%3A1300354540",
+          "price": "USD5.99"
         },
         {
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/region/eu/detail/0SXJ3K8EX9UX127M9QJQ5T0P4S?ref_=atv_dp",
-          "price": "USD2.99"
+          "price": "USD9.99"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/region/eu/detail/0SXJ3K8EX9UX127M9QJQ5T0P4S?ref_=atv_dp",
-          "price": "USD3.99"
+          "price": "USD39.99"
         },
         {
           "service": "apple",
@@ -7638,6 +7799,12 @@
           "link": "https://tv.apple.com/us/movie/dunkirk/umc.cmc.92rtp3fxthxcj84etmv1ymj5?playableId=tvs.sbd.1000230%3AALVE01KWJ2ACMGEVHTE99VMCEJGHQE"
         },
         {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8afa84c-5903-3c19-7f53-a10540d1503c"
+        },
+        {
           "service": "fandango",
           "type": "rent",
           "quality": "uhd",
@@ -7649,7 +7816,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Dunkirk/851343",
-          "price": "USD9.99"
+          "price": "USD7.99"
         },
         {
           "service": "disney",
@@ -7658,24 +7825,23 @@
           "link": "https://www.disneyplus.com/browse/entity-ea2ce48b-b1a0-4efc-a484-a7ec1415cf5e"
         },
         {
+          "service": "hulu",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://www.hulu.com/movie/dunkirk-ea2ce48b-b1a0-4efc-a484-a7ec1415cf5e"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/dunkirk/umc.cmc.92rtp3fxthxcj84etmv1ymj5?playableId=tvs.sbd.9001%3A1300354540",
-          "price": "USD12.99"
-        },
-        {
-          "service": "apple",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/dunkirk/umc.cmc.92rtp3fxthxcj84etmv1ymj5?playableId=tvs.sbd.9001%3A1300354540",
-          "price": "USD5.99"
+          "price": "USD7.99"
         },
         {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/c53f95b33e235268b022c8767a65ad01"
+          "link": "https://app.roku.com/details/c53f95b33e235268b022c8767a65ad01"
         },
         {
           "service": "plex",
@@ -7712,7 +7878,28 @@
       "director": "John H. Lee",
       "plot": "A team of spies is sent into Incheon to gain intelligence on North Korean positions ahead of the invasion by UN forces.",
       "poster": "https://m.media-amazon.com/images/M/MV5BZWRiODc4MDMtZTkyNy00NzA0LWIzMGEtOGMwYjljY2MwZTY2XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
-      "streaming_options": [],
+      "streaming_options": [
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FTHM2UMN44EPFVOH2TL9EIA72?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FTHM2UMN44EPFVOH2TL9EIA72?ref_=atv_dp",
+          "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FTHM2UMN44EPFVOH2TL9EIA72?ref_=atv_dp",
+          "price": "USD34.99"
+        }
+      ],
       "ar": null,
       "br": null,
       "jr": null,
@@ -7735,18 +7922,18 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BOWEzMDI0MTUtMjQ0Yy00MGRhLWI4YjAtZTgzZTM3NTYxZGJkXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Predator/8973",
-          "price": "USD3.99"
-        },
-        {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0JHYXK5EOK0U0V77GF0R646PAX?ref_=atv_dp",
           "price": "USD4.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Predator/8973",
+          "price": "USD3.99"
         },
         {
           "service": "prime",
@@ -7801,13 +7988,6 @@
         {
           "service": "fandango",
           "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Bridge-on-the-River-Kwai/16623",
-          "price": "USD12.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/The-Bridge-on-the-River-Kwai/16623",
           "price": "USD14.99"
@@ -7818,6 +7998,13 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/The-Bridge-on-the-River-Kwai/16623",
           "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/The-Bridge-on-the-River-Kwai/16623",
+          "price": "USD12.99"
         }
       ],
       "ar": null,
@@ -7863,23 +8050,23 @@
         },
         {
           "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Memphis-Belle/9134",
-          "price": "USD5.99"
-        },
-        {
-          "service": "fandango",
           "type": "buy",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Memphis-Belle/9134",
           "price": "USD12.99"
         },
         {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Memphis-Belle/9134",
+          "price": "USD5.99"
+        },
+        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/7335bbb5365353c2822b7871772a1ec5"
+          "link": "https://app.roku.com/details/7335bbb5365353c2822b7871772a1ec5"
         }
       ],
       "ar": null,
@@ -7904,6 +8091,12 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTc5OTk4MTM3M15BMl5BanBnXkFtZTgwODcxNjg3MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0OFN3RXG6XPKJI65K2893ODWQX?ref_=atv_dp"
+        },
+        {
           "service": "plex",
           "type": "rent",
           "quality": "hd",
@@ -7911,11 +8104,10 @@
           "price": "USD2.99"
         },
         {
-          "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OFN3RXG6XPKJI65K2893ODWQX?ref_=atv_dp",
-          "price": "USD3.99"
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/I5QPe_ZWvcVpTMpKIMjYG392hXknGtsM/"
         },
         {
           "service": "hulu",
@@ -7924,18 +8116,25 @@
           "link": "https://www.hulu.com/movie/edge-of-tomorrow-f63a32e8-d088-4cf7-bcc8-8a1415441464"
         },
         {
-          "service": "plex",
+          "service": "prime",
           "type": "buy",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/edge-of-tomorrow-2014",
-          "price": "USD10.99"
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0OFN3RXG6XPKJI65K2893ODWQX?ref_=atv_dp",
+          "price": "USD7.99"
         },
         {
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OFN3RXG6XPKJI65K2893ODWQX?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0OFN3RXG6XPKJI65K2893ODWQX?ref_=atv_dp",
+          "price": "USD4.99"
+        },
+        {
+          "service": "plex",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/edge-of-tomorrow-2014",
+          "price": "USD10.99"
         },
         {
           "service": "fandango",
@@ -7949,7 +8148,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Live-Die-Repeat-Edge-of-Tomorrow/538453",
-          "price": "USD9.99"
+          "price": "USD7.99"
         },
         {
           "service": "disney",
@@ -7964,11 +8163,17 @@
           "link": "https://tv.apple.com/us/movie/edge-of-tomorrow/umc.cmc.b5i2nkyck3kyifzh7d72atnd?playableId=tvs.sbd.1000230%3AI5QPe_ZWvcVpTMpKIMjYG392hXknGtsM"
         },
         {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/90fe123ff1105804bf7eb7a0500f62c9"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/edge-of-tomorrow/umc.cmc.b5i2nkyck3kyifzh7d72atnd?playableId=tvs.sbd.9001%3A878770824",
-          "price": "USD14.99"
+          "price": "USD7.99"
         },
         {
           "service": "apple",
@@ -7976,12 +8181,6 @@
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/edge-of-tomorrow/umc.cmc.b5i2nkyck3kyifzh7d72atnd?playableId=tvs.sbd.9001%3A878770824",
           "price": "USD4.99"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://app.roku.com/details/90fe123ff1105804bf7eb7a0500f62c9"
         }
       ],
       "ar": null,
@@ -8033,6 +8232,12 @@
       "plot": "A retired Special Forces colonel tries to save his daughter, who was abducted by his former subordinate.",
       "poster": "https://m.media-amazon.com/images/M/MV5BZjAyNTRiMTEtNzNlZS00YTZhLThmNzQtZjBkOWQ4N2Y4YjQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
       "streaming_options": [
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/6ad90a49a815742894ececd6/"
+        },
         {
           "service": "apple",
           "type": "rent",
@@ -8146,13 +8351,6 @@
           "price": "USD3.99"
         },
         {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0R5KCV9QMO65V2O74PUJHVPBY0?ref_=atv_dp",
-          "price": "USD9.99"
-        },
-        {
           "service": "apple",
           "type": "buy",
           "quality": "hd",
@@ -8166,22 +8364,35 @@
           "link": "https://www.hoopladigital.com/movie/19929396"
         },
         {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/52226286255a57acbe20aadebb042860"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0R5KCV9QMO65V2O74PUJHVPBY0?ref_=atv_dp",
+          "price": "USD9.99"
+        },
+        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0R5KCV9QMO65V2O74PUJHVPBY0?ref_=atv_dp"
         },
         {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/52226286255a57acbe20aadebb042860"
-        },
-        {
           "service": "kanopy",
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.kanopy.com/en/product/15960166"
+        },
+        {
+          "service": "prime",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0R5KCV9QMO65V2O74PUJHVPBY0?ref_=atv_dp"
         },
         {
           "service": "prime",
@@ -8225,31 +8436,17 @@
       "streaming_options": [
         {
           "service": "apple",
-          "type": "buy",
+          "type": "rent",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/green-zone/umc.cmc.6q22y2gw6lbh3q1zdfrp9x54q?playableId=tvs.sbd.9001%3A364196254",
-          "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Green-Zone/172493",
           "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/Green-Zone/172493",
-          "price": "USD14.99"
         },
         {
           "service": "apple",
-          "type": "rent",
+          "type": "buy",
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/green-zone/umc.cmc.6q22y2gw6lbh3q1zdfrp9x54q?playableId=tvs.sbd.9001%3A364196254",
-          "price": "USD3.99"
+          "price": "USD14.99"
         },
         {
           "service": "prime",
@@ -8263,6 +8460,20 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0NLO0TKR5YAZUW7U82KIUX4JP0?ref_=atv_dp",
+          "price": "USD14.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Green-Zone/172493",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/Green-Zone/172493",
           "price": "USD14.99"
         }
       ],
@@ -8379,13 +8590,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTBjYjM3MTQtNmIxMi00MDY0LWExMGItYzY5MWI2MjU4YWNhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0SPSWE1BDCGPRGZ3GBKTBZB9MS?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
           "service": "apple",
           "type": "buy",
           "quality": "hd",
@@ -8401,10 +8605,17 @@
         },
         {
           "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0SPSWE1BDCGPRGZ3GBKTBZB9MS?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0SPSWE1BDCGPRGZ3GBKTBZB9MS?ref_=atv_dp",
-          "price": "USD14.99"
+          "price": "USD4.99"
         },
         {
           "service": "apple",
@@ -8478,33 +8689,13 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/59a70191f0f9a0b8384dfcd5/details"
+          "link": "https://pluto.tv/us/movies/59a70191f0f9a0b8384dfcd5/"
         },
         {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0SGJENET5M8XBN2R89T5HQS9ZN?ref_=atv_dp"
-        },
-        {
-          "service": "hoopla",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.hoopladigital.com/movie/11080306"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Salvador/140779",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Salvador/140779",
-          "price": "USD14.99"
         },
         {
           "service": "mgmplus",
@@ -8520,6 +8711,26 @@
           "price": "USD3.99"
         },
         {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Salvador/140779",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Salvador/140779",
+          "price": "USD14.99"
+        },
+        {
+          "service": "hoopla",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.hoopladigital.com/movie/11080306"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "hd",
@@ -8530,13 +8741,13 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/cffae3010eb05fe9ad2cf9cc57777d55"
+          "link": "https://app.roku.com/details/cffae3010eb05fe9ad2cf9cc57777d55"
         },
         {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/62bbe4c509f31a001372e2fa/details"
+          "link": "https://pluto.tv/us/movies/62bbe4c509f31a001372e2fa/"
         }
       ],
       "ar": null,
@@ -8561,13 +8772,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "plex",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/inglourious-basterds-2009",
-          "price": "USD3.99"
-        },
-        {
           "service": "fandango",
           "type": "buy",
           "quality": "uhd",
@@ -8582,6 +8786,13 @@
           "price": "USD5.99"
         },
         {
+          "service": "plex",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/inglourious-basterds-2009",
+          "price": "USD3.99"
+        },
+        {
           "service": "prime",
           "type": "rent",
           "quality": "hd",
@@ -8590,13 +8801,6 @@
         },
         {
           "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0J71TVVX2R7ISTOIVFTXIC4US8?ref_=atv_dp",
-          "price": "USD14.99"
-        },
-        {
-          "service": "prime",
           "type": "addon",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0J71TVVX2R7ISTOIVFTXIC4US8?ref_=atv_dp"
@@ -8606,6 +8810,12 @@
           "type": "addon",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0J71TVVX2R7ISTOIVFTXIC4US8?ref_=atv_dp"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/6ae8f869eb2f8545552d2096/"
         },
         {
           "service": "apple",
@@ -8626,6 +8836,13 @@
           "type": "addon",
           "quality": "hd",
           "link": "https://app.roku.com/details/0a3a47db6cee5548ab42f08db723df5e"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0J71TVVX2R7ISTOIVFTXIC4US8?ref_=atv_dp",
+          "price": "USD14.99"
         }
       ],
       "ar": null,
@@ -8653,7 +8870,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/137ccfe1e323517caf8cdad390806e90"
+          "link": "https://app.roku.com/details/137ccfe1e323517caf8cdad390806e90"
         },
         {
           "service": "apple",
@@ -8669,17 +8886,16 @@
           "link": "https://pluto.tv/gsa/on-demand/movies/654a87cf4827fc001a13274c/details"
         },
         {
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/FKeNCHOgo9R_gwqsNipTUJBROkG589zR/"
+        },
+        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0KJKH58Q5MH6MVANKSWVAVZPMC?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0KJKH58Q5MH6MVANKSWVAVZPMC?ref_=atv_dp",
-          "price": "USD14.99"
         },
         {
           "service": "prime",
@@ -8712,7 +8928,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/654eb32391ee7c001adb062e/details"
+          "link": "https://pluto.tv/us/movies/654eb32391ee7c001adb062e/"
         },
         {
           "service": "apple",
@@ -8726,6 +8942,13 @@
           "quality": "hd",
           "link": "https://tv.apple.com/us/movie/flags-of-our-fathers/umc.cmc.6nqb9fq75lli9fgg0wgy07h5k?playableId=tvs.sbd.9001%3A578211697",
           "price": "USD5.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0KJKH58Q5MH6MVANKSWVAVZPMC?ref_=atv_dp",
+          "price": "USD14.99"
         },
         {
           "service": "tubi",
@@ -8759,8 +8982,8 @@
           "service": "prime",
           "type": "rent",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OO13I3GMEPRDT9KLZVDZZZWQL?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0OO13I3GMEPRDT9KLZVDZZZWQL?ref_=atv_dp",
+          "price": "USD4.99"
         },
         {
           "service": "fandango",
@@ -8780,8 +9003,8 @@
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0OO13I3GMEPRDT9KLZVDZZZWQL?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0OO13I3GMEPRDT9KLZVDZZZWQL?ref_=atv_dp",
+          "price": "USD12.99"
         },
         {
           "service": "apple",
@@ -8820,6 +9043,12 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNmQ2NmI2ODYtMDQzNS00NzQyLTkzZjgtZmZlYTQ5MTc1OWU3XkEyXkFqcGc@._V1_QL75_UX380_CR0,10,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "hoopla",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.hoopladigital.com/movie/11080305"
+        },
+        {
           "service": "prime",
           "type": "subscription",
           "quality": "sd",
@@ -8844,12 +9073,6 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0MUBHL52ZIH6YOW7OGBIYZL72A?ref_=atv_dp",
           "price": "USD14.99"
-        },
-        {
-          "service": "hoopla",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.hoopladigital.com/movie/11080305"
         },
         {
           "service": "fandango",
@@ -8926,13 +9149,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZWM1YzRhODktZDE1MC00NzBlLTk0NGMtOGNhZDQyMmJiZGFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,13,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "prime",
-          "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FPCQ27Z2W0SYNODR2YVYQYAQH?ref_=atv_dp",
-          "price": "USD1.99"
-        },
-        {
           "service": "apple",
           "type": "rent",
           "quality": "uhd",
@@ -8949,21 +9165,27 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/7bcc1da147c95d7fb71119fb4603cc84"
+          "link": "https://app.roku.com/details/7bcc1da147c95d7fb71119fb4603cc84"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0FPCQ27Z2W0SYNODR2YVYQYAQH?ref_=atv_dp"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FPCQ27Z2W0SYNODR2YVYQYAQH?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0FPCQ27Z2W0SYNODR2YVYQYAQH?ref_=atv_dp",
+          "price": "USD5.00"
         },
         {
           "service": "prime",
           "type": "rent",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FPCQ27Z2W0SYNODR2YVYQYAQH?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0FPCQ27Z2W0SYNODR2YVYQYAQH?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "fandango",
@@ -8989,7 +9211,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/d8999b122366595c9793a50adf487780"
+          "link": "https://app.roku.com/details/d8999b122366595c9793a50adf487780"
         },
         {
           "service": "plex",
@@ -9028,6 +9250,13 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTIzMjc2ODQ2NV5BMl5BanBnXkFtZTYwODkzNTA3._V1_QL75_UY562_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0I5PMWZ6C84TU5IUYUY13EGELH?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
           "service": "apple",
           "type": "buy",
           "quality": "hd",
@@ -9060,13 +9289,6 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0I5PMWZ6C84TU5IUYUY13EGELH?ref_=atv_dp",
           "price": "USD12.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0I5PMWZ6C84TU5IUYUY13EGELH?ref_=atv_dp",
-          "price": "USD3.99"
         },
         {
           "service": "apple",
@@ -9143,7 +9365,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/6ad90bb8f5794482342fb0e2/details"
+          "link": "https://pluto.tv/us/movies/6ad90bb8f5794482342fb0e2/"
         }
       ],
       "ar": null,
@@ -9187,6 +9409,12 @@
           "link": "https://www.netflix.com/title/60004468"
         },
         {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0QY1JRGCM8GHO2KJN8YQ4R0801?ref_=atv_dp"
+        },
+        {
           "service": "fandango",
           "type": "rent",
           "quality": "hd",
@@ -9211,7 +9439,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0QBV72Z9ZSN0LXEA1GXRNUZ5K6?ref_=atv_dp",
-          "price": "USD4.99"
+          "price": "USD18.99"
         },
         {
           "service": "prime",
@@ -9270,6 +9498,19 @@
           "link": "https://tv.apple.com/us/movie/valkyrie/umc.cmc.5i3oizmz85jrgc2o0cfi0nn40?playableId=tvs.sbd.1000185%3AMV002139660000"
         },
         {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/3c982375410a5d439e077dd5c8f4c7e8"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0NV4IPXLBWJGHWI6EN7N3G1HXT?ref_=atv_dp",
+          "price": "USD1.99"
+        },
+        {
           "service": "fandango",
           "type": "buy",
           "quality": "hd",
@@ -9284,17 +9525,11 @@
           "price": "USD3.99"
         },
         {
-          "service": "mgmplus",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.mgmplus.com/movie/valkyrie-2008"
-        },
-        {
           "service": "prime",
           "type": "rent",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0NV4IPXLBWJGHWI6EN7N3G1HXT?ref_=atv_dp",
-          "price": "USD1.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0NV4IPXLBWJGHWI6EN7N3G1HXT?ref_=atv_dp",
+          "price": "USD2.99"
         },
         {
           "service": "plex",
@@ -9304,23 +9539,17 @@
           "price": "USD3.99"
         },
         {
-          "service": "prime",
-          "type": "addon",
+          "service": "mgmplus",
+          "type": "subscription",
           "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0NV4IPXLBWJGHWI6EN7N3G1HXT?ref_=atv_dp"
+          "link": "https://www.mgmplus.com/movie/valkyrie-2008"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0NV4IPXLBWJGHWI6EN7N3G1HXT?ref_=atv_dp",
-          "price": "USD1.99"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/3c982375410a5d439e077dd5c8f4c7e8"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0NV4IPXLBWJGHWI6EN7N3G1HXT?ref_=atv_dp",
+          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -9380,10 +9609,10 @@
           "price": "USD14.99"
         },
         {
-          "service": "fandango",
+          "service": "apple",
           "type": "buy",
           "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Biloxi-Blues/5426",
+          "link": "https://tv.apple.com/us/movie/biloxi-blues/umc.cmc.2phjeswptu3nxrv00nrcupubh?playableId=tvs.sbd.9001%3A281498337",
           "price": "USD14.99"
         },
         {
@@ -9394,10 +9623,10 @@
           "price": "USD3.99"
         },
         {
-          "service": "apple",
+          "service": "fandango",
           "type": "buy",
           "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/biloxi-blues/umc.cmc.2phjeswptu3nxrv00nrcupubh?playableId=tvs.sbd.9001%3A281498337",
+          "link": "https://athome.fandango.com/content/browse/details/Biloxi-Blues/5426",
           "price": "USD14.99"
         },
         {
@@ -9433,13 +9662,7 @@
           "service": "roku",
           "type": "free",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/e241888ee7e85b3d859f6df5bd391aa5"
-        },
-        {
-          "service": "xumoplay",
-          "type": "free",
-          "quality": "hd",
-          "link": "https://play.xumo.com/free-movies/all-quiet-on-the-western-front/XM0FD9FLDUVFZQ"
+          "link": "https://app.roku.com/details/e241888ee7e85b3d859f6df5bd391aa5"
         },
         {
           "service": "kanopy",
@@ -9480,6 +9703,12 @@
           "link": "https://watch.plex.tv/movie/all-quiet-on-the-western-front-1930"
         },
         {
+          "service": "xumoplay",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://play.xumo.com/free-movies/all-quiet-on-the-western-front/XM0FD9FLDUVFZQ"
+        },
+        {
           "service": "hoopla",
           "type": "subscription",
           "quality": "sd",
@@ -9514,6 +9743,12 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDk2NDY5YjktMjEyMC00OTJhLTkzM2EtY2Q4Y2RjYzc2Yjk4XkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "kanopy",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.kanopy.com/en/product/11677948"
+        },
+        {
           "service": "apple",
           "type": "addon",
           "quality": "hd",
@@ -9544,12 +9779,6 @@
           "link": "https://www.amazon.com/gp/video/detail/0LISGE4A2FWHPZ3ZKIDWWWGT60?ref_=atv_dp"
         },
         {
-          "service": "kanopy",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.kanopy.com/en/product/11677948"
-        },
-        {
           "service": "plex",
           "type": "free",
           "quality": "hd",
@@ -9577,6 +9806,12 @@
       "plot": "Traudl Junge, the final secretary for Adolf Hitler, tells of the Nazi dictator's final days in his Berlin bunker at the end of WWII.",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTU0NTU5NTAyMl5BMl5BanBnXkFtZTYwNzYwMDg2._V1_QL75_UY562_CR2,0,380,562_.jpg",
       "streaming_options": [
+        {
+          "service": "xumoplay",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://play.xumo.com/free-movies/downfall-broadcast-edit/XM0P4BN4F3SHAT"
+        },
         {
           "service": "apple",
           "type": "buy",
@@ -9611,20 +9846,6 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0SWPMYJIBBKFQ68IZQ78FML58Z?ref_=atv_dp",
           "price": "USD9.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0SWPMYJIBBKFQ68IZQ78FML58Z?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0SWPMYJIBBKFQ68IZQ78FML58Z?ref_=atv_dp",
-          "price": "USD7.99"
         },
         {
           "service": "hoopla",
@@ -9703,10 +9924,18 @@
           "price": "USD2.99"
         },
         {
-          "service": "xumoplay",
-          "type": "free",
+          "service": "prime",
+          "type": "rent",
           "quality": "hd",
-          "link": "https://play.xumo.com/free-movies/downfall-broadcast-edit/XM0P4BN4F3SHAT"
+          "link": "https://www.amazon.com/gp/video/detail/0SWPMYJIBBKFQ68IZQ78FML58Z?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0SWPMYJIBBKFQ68IZQ78FML58Z?ref_=atv_dp",
+          "price": "USD7.99"
         }
       ],
       "ar": null,
@@ -9731,25 +9960,25 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODlkNjJmN2ItOWE3Yy00MTkxLThjNTUtMWRiNDFhOWM5ZTAzXkEyXkFqcGc@._V1_QL75_UX380_CR0,10,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0KN3PDNDDD0LE0VCGIXFE5H6O6?ref_=atv_dp",
-          "price": "USD4.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Von-Ryan-s-Express/7860",
-          "price": "USD5.00"
-        },
-        {
           "service": "fandango",
           "type": "rent",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Von-Ryan-s-Express/7860",
           "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Von-Ryan-s-Express/7860",
+          "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0KN3PDNDDD0LE0VCGIXFE5H6O6?ref_=atv_dp",
+          "price": "USD4.99"
         },
         {
           "service": "prime",
@@ -9821,7 +10050,7 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Sicario/696312",
-          "price": "USD14.99"
+          "price": "USD5.00"
         },
         {
           "service": "prime",
@@ -9838,16 +10067,36 @@
         },
         {
           "service": "prime",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c89dd45e-bf48-4b8a-80d4-76b9863a003f"
+        },
+        {
+          "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0P0XTHI3ZO4RBUNV34QAUMAAIJ?ref_=atv_dp",
-          "price": "USD14.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0R16IGS8HMX51YS5XS5YFXTV7J?ref_=atv_dp",
+          "price": "USD34.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0R16IGS8HMX51YS5XS5YFXTV7J?ref_=atv_dp",
+          "price": "USD9.99"
         },
         {
           "service": "hulu",
           "type": "addon",
           "quality": "hd",
           "link": "https://www.hulu.com/movie/sicario-a63c4b16-b350-423b-9131-ef0834b8e58e"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0P0XTHI3ZO4RBUNV34QAUMAAIJ?ref_=atv_dp",
+          "price": "USD4.99"
         },
         {
           "service": "fandango",
@@ -9863,11 +10112,10 @@
           "link": "https://play.hbomax.com/movie/825604ff-c3aa-49d1-a47f-55bb6f1535af"
         },
         {
-          "service": "apple",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/sicario/umc.cmc.2hmfcfgt55co8borra1prueqx?playableId=tvs.sbd.9001%3A1040631578",
-          "price": "USD14.99"
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/d96f6e6a97585b08873e3d2a447358c4"
         },
         {
           "service": "apple",
@@ -9877,10 +10125,11 @@
           "price": "USD3.99"
         },
         {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://app.roku.com/details/d96f6e6a97585b08873e3d2a447358c4"
+          "service": "apple",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/sicario/umc.cmc.2hmfcfgt55co8borra1prueqx?playableId=tvs.sbd.9001%3A1040631578",
+          "price": "USD4.99"
         }
       ],
       "ar": null,
@@ -9941,7 +10190,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Sands-of-Iwo-Jima/13236",
-          "price": "USD4.99"
+          "price": "USD12.99"
         },
         {
           "service": "prime",
@@ -9977,14 +10226,14 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0JK1HA6MPXLYO5BJYXC61PGLSD?ref_=atv_dp",
-          "price": "USD4.99"
+          "price": "USD14.99"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0L8EYVVMXVA46TTY6SZYBFLATI?ref_=atv_dp",
-          "price": "USD9.99"
+          "price": "USD4.99"
         },
         {
           "service": "hulu",
@@ -9996,7 +10245,13 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/60da327bb8187f00136b07f2/details"
+          "link": "https://pluto.tv/us/movies/60da327bb8187f00136b07f2/"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/c73851577ee85963a17a27066b68a923"
         },
         {
           "service": "fandango",
@@ -10010,19 +10265,6 @@
           "type": "rent",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0JK1HA6MPXLYO5BJYXC61PGLSD?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/c73851577ee85963a17a27066b68a923"
-        },
-        {
-          "service": "plex",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/terminator-2-judgment-day-1991",
           "price": "USD3.99"
         },
         {
@@ -10041,7 +10283,7 @@
         {
           "service": "paramount",
           "type": "subscription",
-          "quality": "hd",
+          "quality": "sd",
           "link": "https://www.paramountplus.com/movies/video/3dV6QPYFsD3D1QNlc9P_e25rR9Z54bVC/"
         },
         {
@@ -10056,6 +10298,13 @@
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.kanopy.com/en/product/15032969"
+        },
+        {
+          "service": "plex",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/terminator-2-judgment-day-1991",
+          "price": "USD3.99"
         },
         {
           "service": "disney",
@@ -10099,6 +10348,20 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMjEzYmZkNjktODBmYi00NzNkLWIzMjItMjhkMWZiZTZlN2MwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "plex",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/wonder-woman-2017",
+          "price": "USD3.99"
+        },
+        {
+          "service": "plex",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/wonder-woman-2017",
+          "price": "USD10.99"
+        },
+        {
           "service": "hulu",
           "type": "addon",
           "quality": "hd",
@@ -10125,6 +10388,13 @@
           "price": "USD7.99"
         },
         {
+          "service": "apple",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/wonder-woman/umc.cmc.z7v0grnlsjbdd8l699lou0wq?playableId=tvs.sbd.9001%3A1235765633",
+          "price": "USD4.99"
+        },
+        {
           "service": "fandango",
           "type": "rent",
           "quality": "uhd",
@@ -10146,37 +10416,16 @@
         },
         {
           "service": "apple",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/wonder-woman/umc.cmc.z7v0grnlsjbdd8l699lou0wq?playableId=tvs.sbd.9001%3A1235765633",
-          "price": "USD4.99"
-        },
-        {
-          "service": "apple",
           "type": "buy",
           "quality": "uhd",
           "link": "https://tv.apple.com/us/movie/wonder-woman/umc.cmc.z7v0grnlsjbdd8l699lou0wq?playableId=tvs.sbd.9001%3A1235765633",
           "price": "USD7.99"
         },
         {
-          "service": "plex",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/wonder-woman-2017",
-          "price": "USD10.99"
-        },
-        {
-          "service": "plex",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://watch.plex.tv/movie/wonder-woman-2017",
-          "price": "USD3.99"
-        },
-        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/e2fc7d09118d5a599d4d88e0cd4a37a6"
+          "link": "https://app.roku.com/details/e2fc7d09118d5a599d4d88e0cd4a37a6"
         }
       ],
       "ar": null,
@@ -10207,32 +10456,6 @@
           "link": "https://www.amcplus.com/movies/starship-troopers--1061256"
         },
         {
-          "service": "roku",
-          "type": "addon",
-          "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/9cbbcf548ec95d38a9c8d929cfed2306"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0I9UNHC43NXITMMVI3GVYATXKV?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
-          "type": "addon",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0I9UNHC43NXITMMVI3GVYATXKV?ref_=atv_dp"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0I9UNHC43NXITMMVI3GVYATXKV?ref_=atv_dp",
-          "price": "USD14.99"
-        },
-        {
           "service": "fandango",
           "type": "rent",
           "quality": "uhd",
@@ -10247,11 +10470,43 @@
           "price": "USD13.99"
         },
         {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0I9UNHC43NXITMMVI3GVYATXKV?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0I9UNHC43NXITMMVI3GVYATXKV?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0I9UNHC43NXITMMVI3GVYATXKV?ref_=atv_dp",
+          "price": "USD14.99"
+        },
+        {
           "service": "plex",
           "type": "rent",
           "quality": "hd",
           "link": "https://watch.plex.tv/movie/starship-troopers-1997",
           "price": "USD3.99"
+        },
+        {
+          "service": "amc",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://watch.amcplus.com/interstitial/1050482"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/9cbbcf548ec95d38a9c8d929cfed2306"
         },
         {
           "service": "plex",
@@ -10283,22 +10538,16 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNTNiMzUyZjQtY2RlOS00MjIxLWFlMjAtNjI1NjkzY2JjN2M3XkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "roku",
-          "type": "addon",
+          "service": "paramount",
+          "type": "subscription",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/1a14f147bb5354cd8a496a21fea68452"
+          "link": "https://www.paramountplus.com/movies/video/NO5mtr6vGEwrqqpAbW56a4glRzHs0fBO/"
         },
         {
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
           "link": "https://pluto.tv/gsa/on-demand/movies/654a4885939c4b001a54d842/details"
-        },
-        {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5dca09d573738f67db08e8d6/details"
         },
         {
           "service": "fandango",
@@ -10313,6 +10562,18 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Rambo-First-Blood-Part-2/7241",
           "price": "USD4.99"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/gsa/on-demand/movies/5dca09d573738f67db08e8d6/details"
+        },
+        {
+          "service": "roku",
+          "type": "addon",
+          "quality": "hd",
+          "link": "https://app.roku.com/details/1a14f147bb5354cd8a496a21fea68452"
         }
       ],
       "ar": null,
@@ -10427,20 +10688,6 @@
         },
         {
           "service": "fandango",
-          "type": "buy",
-          "quality": "sd",
-          "link": "https://athome.fandango.com/content/browse/details/Army-of-Shadows/70327",
-          "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Army-of-Shadows/70327",
-          "price": "USD19.99"
-        },
-        {
-          "service": "fandango",
           "type": "rent",
           "quality": "sd",
           "link": "https://athome.fandango.com/content/browse/details/Army-of-Shadows/70327",
@@ -10452,6 +10699,20 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Army-of-Shadows/70327",
           "price": "USD6.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://athome.fandango.com/content/browse/details/Army-of-Shadows/70327",
+          "price": "USD14.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Army-of-Shadows/70327",
+          "price": "USD19.99"
         }
       ],
       "ar": null,
@@ -10487,7 +10748,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Kelly-s-Heroes/9338",
-          "price": "USD12.99"
+          "price": "USD7.99"
         }
       ],
       "ar": null,
@@ -10519,6 +10780,12 @@
           "price": "USD3.99"
         },
         {
+          "service": "hulu",
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://www.hulu.com/movie/aliens-b2ae8903-e3c5-4ae1-a9f7-885c04985f96"
+        },
+        {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
@@ -10526,10 +10793,11 @@
           "price": "USD4.99"
         },
         {
-          "service": "hulu",
-          "type": "subscription",
+          "service": "prime",
+          "type": "buy",
           "quality": "uhd",
-          "link": "https://www.hulu.com/movie/aliens-b2ae8903-e3c5-4ae1-a9f7-885c04985f96"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0GZ2B2Z4J595JMW4NBT7FAEE2K?ref_=atv_dp",
+          "price": "USD49.99"
         },
         {
           "service": "prime",
@@ -10551,6 +10819,26 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Aliens-Theatrical/8874",
           "price": "USD19.99"
+        },
+        {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "uhd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eb617df-d33a-c976-d746-bafb16c7d4bc"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0GZ2B2Z4J595JMW4NBT7FAEE2K?ref_=atv_dp",
+          "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0GZ2B2Z4J595JMW4NBT7FAEE2K?ref_=atv_dp",
+          "price": "USD44.99"
         },
         {
           "service": "disney",
@@ -10698,7 +10986,7 @@
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/1668f66b42ed5218b70f0c742e11d0bf"
+          "link": "https://app.roku.com/details/1668f66b42ed5218b70f0c742e11d0bf"
         }
       ],
       "ar": null,
@@ -10748,7 +11036,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0HOOHI9LLL8AYOOSV3OO914WLE?ref_=atv_dp",
-          "price": "USD4.99"
+          "price": "USD9.99"
         },
         {
           "service": "apple",
@@ -10787,31 +11075,6 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZjE4YjllODAtZGMxZS00Mjg2LThkOWUtZjNkMjQ5YThiNDU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "prime",
-          "type": "free",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/detail/0HTRTOHDBWPPDE8H613MQCSVGZ?ref_=atv_dp"
-        },
-        {
-          "service": "plutotv",
-          "type": "free",
-          "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/63be0a1a6d79340013528c3d/details"
-        },
-        {
-          "service": "kanopy",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://www.kanopy.com/en/product/11553211"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0HTRTOHDBWPPDE8H613MQCSVGZ?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
           "service": "fandango",
           "type": "free",
           "quality": "hd",
@@ -10829,7 +11092,25 @@
           "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Platoon/140297",
-          "price": "USD14.99"
+          "price": "USD5.00"
+        },
+        {
+          "service": "prime",
+          "type": "free",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0HTRTOHDBWPPDE8H613MQCSVGZ?ref_=atv_dp"
+        },
+        {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/gsa/on-demand/movies/63be0a1a6d79340013528c3d/details"
+        },
+        {
+          "service": "kanopy",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.kanopy.com/en/product/11553211"
         },
         {
           "service": "apple",
@@ -10906,6 +11187,13 @@
           "type": "addon",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0HTRTOHDBWPPDE8H613MQCSVGZ?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0HTRTOHDBWPPDE8H613MQCSVGZ?ref_=atv_dp",
+          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -11013,6 +11301,13 @@
           "price": "USD9.99"
         },
         {
+          "service": "apple",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://tv.apple.com/us/movie/operation-dumbo-drop/umc.cmc.5o9n5o8fkufemj2tllt3ro3ul?playableId=tvs.sbd.9001%3A444880842",
+          "price": "USD4.99"
+        },
+        {
           "service": "fandango",
           "type": "rent",
           "quality": "hd",
@@ -11025,13 +11320,6 @@
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/Operation-Dumbo-Drop/30831",
           "price": "USD17.99"
-        },
-        {
-          "service": "apple",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://tv.apple.com/us/movie/operation-dumbo-drop/umc.cmc.5o9n5o8fkufemj2tllt3ro3ul?playableId=tvs.sbd.9001%3A444880842",
-          "price": "USD4.99"
         }
       ],
       "ar": null,
@@ -11085,17 +11373,17 @@
         },
         {
           "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0ND548M9ACA8DG2O9ISVYRG51M?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0ND548M9ACA8DG2O9ISVYRG51M?ref_=atv_dp",
           "price": "USD9.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0ND548M9ACA8DG2O9ISVYRG51M?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "fandango",
@@ -11203,7 +11491,7 @@
       "year": "1979",
       "imdb_id": "tt0078788",
       "imdb_rating": "8.4",
-      "imdb_votes": "783,668",
+      "imdb_votes": "783,962",
       "imdb_url": "https://www.imdb.com/title/tt0078788",
       "runtime": "147 min",
       "genre": "Drama, Mystery, War",
@@ -11212,10 +11500,10 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDhiMTljYjYtODc1Yy00MmEwLTg2OTYtYmE1YTRmNDE4MmEwXkEyXkFqcGc@._V1_QL75_UX380_CR0,11,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "plex",
-          "type": "free",
+          "service": "paramount",
+          "type": "subscription",
           "quality": "hd",
-          "link": "https://watch.plex.tv/movie/apocalypse-now-1979"
+          "link": "https://www.paramountplus.com/movies/video/kC8I93T97K8D9NwDN6XGRMQJmpnGIgyr/"
         },
         {
           "service": "fandango",
@@ -11244,6 +11532,38 @@
           "quality": "sd",
           "link": "https://athome.fandango.com/content/browse/details/Apocalypse-Now-Theatrical/14734",
           "price": "USD7.99"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0SXMXZ4WK8IJM6J5BV5IHGRE7F?ref_=atv_dp",
+          "price": "USD3.99"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0SXMXZ4WK8IJM6J5BV5IHGRE7F?ref_=atv_dp"
+        },
+        {
+          "service": "plex",
+          "type": "free",
+          "quality": "hd",
+          "link": "https://watch.plex.tv/movie/apocalypse-now-1979"
+        },
+        {
+          "service": "prime",
+          "type": "addon",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0SXMXZ4WK8IJM6J5BV5IHGRE7F?ref_=atv_dp"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0SXMXZ4WK8IJM6J5BV5IHGRE7F?ref_=atv_dp",
+          "price": "USD14.99"
         }
       ],
       "ar": null,
@@ -11275,11 +11595,11 @@
           "price": "USD3.99"
         },
         {
-          "service": "fandango",
+          "service": "prime",
           "type": "rent",
           "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Dirty-Dozen/10286",
-          "price": "USD4.99"
+          "link": "https://www.amazon.com/gp/video/region/eu/detail/0IQWGMZLJQUC04CFMXKAHRGSLF?ref_=atv_dp",
+          "price": "USD2.99"
         },
         {
           "service": "fandango",
@@ -11289,11 +11609,11 @@
           "price": "USD12.99"
         },
         {
-          "service": "prime",
+          "service": "fandango",
           "type": "rent",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0IQWGMZLJQUC04CFMXKAHRGSLF?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://athome.fandango.com/content/browse/details/The-Dirty-Dozen/10286",
+          "price": "USD4.99"
         }
       ],
       "ar": null,
@@ -11429,19 +11749,6 @@
         {
           "service": "prime",
           "type": "rent",
-          "quality": "sd",
-          "link": "https://www.amazon.com/gp/video/detail/0QFY7GZ7G8MRW6RKYGMJA833VP?ref_=atv_dp",
-          "price": "USD2.99"
-        },
-        {
-          "service": "prime",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea7b2eb-57fe-43ef-92e0-1138e3f95665"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0QFY7GZ7G8MRW6RKYGMJA833VP?ref_=atv_dp",
           "price": "USD3.99"
@@ -11452,6 +11759,26 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0QFY7GZ7G8MRW6RKYGMJA833VP?ref_=atv_dp",
           "price": "USD12.99"
+        },
+        {
+          "service": "prime",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea7b2eb-57fe-43ef-92e0-1138e3f95665"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "sd",
+          "link": "https://www.amazon.com/gp/video/detail/0QFY7GZ7G8MRW6RKYGMJA833VP?ref_=atv_dp",
+          "price": "USD2.99"
+        },
+        {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "uhd",
+          "link": "https://athome.fandango.com/content/browse/details/From-Here-to-Eternity/23608",
+          "price": "USD3.99"
         },
         {
           "service": "fandango",
@@ -11466,13 +11793,6 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/From-Here-to-Eternity/23608",
           "price": "USD14.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "uhd",
-          "link": "https://athome.fandango.com/content/browse/details/From-Here-to-Eternity/23608",
-          "price": "USD3.99"
         }
       ],
       "ar": null,
@@ -11503,18 +11823,17 @@
           "link": "https://tubitv.com/movies/405451/rescue-dawn"
         },
         {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/5a70f862689f93acec188f56/"
+        },
+        {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0K6JIBPJO7EYN7KFGFLDVXB137?ref_=atv_dp",
           "price": "USD14.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0K6JIBPJO7EYN7KFGFLDVXB137?ref_=atv_dp",
-          "price": "USD3.99"
         },
         {
           "service": "plex",
@@ -11533,6 +11852,13 @@
           "type": "subscription",
           "quality": "sd",
           "link": "https://www.hoopladigital.com/movie/12027295"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0K6JIBPJO7EYN7KFGFLDVXB137?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "fandango",
@@ -11591,16 +11917,16 @@
           "link": "https://www.hulu.com/movie/the-battle-of-algiers-6a2ca325-bd66-4512-a809-9e1b0de38f83"
         },
         {
-          "service": "hbo",
-          "type": "subscription",
-          "quality": "sd",
-          "link": "https://play.hbomax.com/movie/61333540-5954-4fee-ac91-49883cd81673"
-        },
-        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0GTE8V1ADQ1ZMIY2X3G4M9OGXI?ref_=atv_dp"
+        },
+        {
+          "service": "hbo",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://play.hbomax.com/movie/61333540-5954-4fee-ac91-49883cd81673"
         },
         {
           "service": "plex",
@@ -11630,30 +11956,23 @@
         {
           "service": "fandango",
           "type": "rent",
-          "quality": "sd",
-          "link": "https://athome.fandango.com/content/browse/details/The-Battle-of-Algiers/3576288",
-          "price": "USD5.99"
-        },
-        {
-          "service": "fandango",
-          "type": "rent",
           "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/The-Battle-of-Algiers/3576288",
-          "price": "USD6.99"
+          "price": "USD3.99"
         },
         {
           "service": "fandango",
           "type": "buy",
-          "quality": "sd",
+          "quality": "hd",
           "link": "https://athome.fandango.com/content/browse/details/The-Battle-of-Algiers/3576288",
           "price": "USD14.99"
         },
         {
           "service": "fandango",
           "type": "buy",
-          "quality": "hd",
+          "quality": "sd",
           "link": "https://athome.fandango.com/content/browse/details/The-Battle-of-Algiers/3576288",
-          "price": "USD19.99"
+          "price": "USD10.99"
         },
         {
           "service": "prime",
@@ -11712,16 +12031,29 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BNGZhODgzYTEtNmI2Mi00MmRmLWFhYzAtNGFkNjQzZmFiM2EwXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "plutotv",
+          "type": "free",
+          "quality": "sd",
+          "link": "https://pluto.tv/us/movies/64c8441863158100138224f4/"
+        },
+        {
           "service": "roku",
           "type": "free",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/679cd751305c5c2eb6d831a7957c8985"
+          "link": "https://app.roku.com/details/679cd751305c5c2eb6d831a7957c8985"
         },
         {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/679cd751305c5c2eb6d831a7957c8985"
+          "link": "https://app.roku.com/details/679cd751305c5c2eb6d831a7957c8985"
+        },
+        {
+          "service": "prime",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0SZAYS49ORSPXDTX6OSYEP7FV6?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "mgmplus",
@@ -11768,13 +12100,6 @@
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0SZAYS49ORSPXDTX6OSYEP7FV6?ref_=atv_dp",
           "price": "USD4.99"
-        },
-        {
-          "service": "prime",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0SZAYS49ORSPXDTX6OSYEP7FV6?ref_=atv_dp",
-          "price": "USD3.99"
         },
         {
           "service": "apple",
@@ -11831,20 +12156,6 @@
           "link": "https://therokuchannel.roku.com/details/9db3060651305b98a9f5d19fbb76f5ad"
         },
         {
-          "service": "fandango",
-          "type": "rent",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Red-Dawn/140307",
-          "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Red-Dawn/140307",
-          "price": "USD14.99"
-        },
-        {
           "service": "mgmplus",
           "type": "subscription",
           "quality": "sd",
@@ -11864,6 +12175,20 @@
           "link": "https://therokuchannel.roku.com/details/9db3060651305b98a9f5d19fbb76f5ad"
         },
         {
+          "service": "fandango",
+          "type": "rent",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Red-Dawn/140307",
+          "price": "USD3.99"
+        },
+        {
+          "service": "fandango",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://athome.fandango.com/content/browse/details/Red-Dawn/140307",
+          "price": "USD5.00"
+        },
+        {
           "service": "prime",
           "type": "addon",
           "quality": "sd",
@@ -11874,7 +12199,7 @@
           "type": "buy",
           "quality": "hd",
           "link": "https://www.amazon.com/gp/video/detail/0KNG9E6YWVT1MRA6P7C510AJYO?ref_=atv_dp",
-          "price": "USD14.99"
+          "price": "USD5.00"
         }
       ],
       "ar": null,
@@ -11920,7 +12245,7 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/58f79a21ba191f80426ac815/details"
+          "link": "https://pluto.tv/us/movies/58f79a21ba191f80426ac815/"
         },
         {
           "service": "fandango",
@@ -11977,10 +12302,10 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODdlODNiYWUtNDU4Mi00OWY0LTk2MmMtZWMwNzA4Yzc1NTAyXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
       "streaming_options": [
         {
-          "service": "hoopla",
-          "type": "subscription",
+          "service": "prime",
+          "type": "addon",
           "quality": "sd",
-          "link": "https://www.hoopladigital.com/movie/14428351"
+          "link": "https://www.amazon.com/gp/video/detail/0FFJSE406P01VFI4CLYT0SJALQ?ref_=atv_dp"
         },
         {
           "service": "plutotv",
@@ -11989,18 +12314,24 @@
           "link": "https://pluto.tv/gsa/on-demand/movies/642314a420cb77001a8c2a20/details"
         },
         {
+          "service": "hoopla",
+          "type": "subscription",
+          "quality": "sd",
+          "link": "https://www.hoopladigital.com/movie/14428351"
+        },
+        {
           "service": "prime",
           "type": "rent",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FFJSE406P01VFI4CLYT0SJALQ?ref_=atv_dp",
-          "price": "USD2.99"
+          "link": "https://www.amazon.com/gp/video/detail/0FFJSE406P01VFI4CLYT0SJALQ?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "prime",
           "type": "buy",
           "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0FFJSE406P01VFI4CLYT0SJALQ?ref_=atv_dp",
-          "price": "USD3.99"
+          "link": "https://www.amazon.com/gp/video/detail/0FFJSE406P01VFI4CLYT0SJALQ?ref_=atv_dp",
+          "price": "USD9.99"
         },
         {
           "service": "fandango",
@@ -12080,10 +12411,16 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BODM5MmQyYjktMzg5Ny00Y2Y1LThlNWQtNjQ5OGMwNmY2YjcyXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "prime",
+          "type": "addon",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0TJDW8PAAQJFK0UUIW0IFPH2PE?ref_=atv_dp"
+        },
+        {
           "service": "roku",
           "type": "addon",
           "quality": "hd",
-          "link": "https://therokuchannel.roku.com/details/d6562c40588f559889587f645bbfaac0"
+          "link": "https://app.roku.com/details/d6562c40588f559889587f645bbfaac0"
         },
         {
           "service": "kanopy",
@@ -12095,21 +12432,21 @@
           "service": "plutotv",
           "type": "free",
           "quality": "sd",
-          "link": "https://pluto.tv/gsa/on-demand/movies/5bd3338767f34cef7af449f0/details"
+          "link": "https://pluto.tv/us/movies/5bd3338767f34cef7af449f0/"
         },
         {
           "service": "prime",
           "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0TJDW8PAAQJFK0UUIW0IFPH2PE?ref_=atv_dp",
-          "price": "USD3.99"
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0TJDW8PAAQJFK0UUIW0IFPH2PE?ref_=atv_dp",
+          "price": "USD6.99"
         },
         {
           "service": "prime",
           "type": "rent",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0TJDW8PAAQJFK0UUIW0IFPH2PE?ref_=atv_dp",
-          "price": "USD2.99"
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0TJDW8PAAQJFK0UUIW0IFPH2PE?ref_=atv_dp",
+          "price": "USD5.99"
         },
         {
           "service": "fandango",
@@ -12150,6 +12487,12 @@
           "type": "free",
           "quality": "sd",
           "link": "https://pluto.tv/gsa/on-demand/movies/633b77858a6c7e0013783317/details"
+        },
+        {
+          "service": "paramount",
+          "type": "subscription",
+          "quality": "hd",
+          "link": "https://www.paramountplus.com/movies/video/YlewrrFBhOMyN2_U4F65O02E2LK_vClH/"
         }
       ],
       "ar": null,
@@ -12174,18 +12517,32 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMjA4MDU0NTUyN15BMl5BanBnXkFtZTgwMzQxMzY4MjE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
       "streaming_options": [
         {
+          "service": "apple",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://tv.apple.com/us/movie/fury/umc.cmc.4wfs3tno6kih50j21qgn1n0m3?playableId=tvs.sbd.9001%3A922628991",
+          "price": "USD14.99"
+        },
+        {
           "service": "fandango",
           "type": "buy",
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Fury/609771",
+          "price": "USD6.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "uhd",
+          "link": "https://www.amazon.com/gp/video/detail/0TISNM7RCZITQ9L58PCK16Y08I?ref_=atv_dp",
           "price": "USD14.99"
         },
         {
           "service": "prime",
           "type": "rent",
           "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0TISNM7RCZITQ9L58PCK16Y08I?ref_=atv_dp",
-          "price": "USD0.99"
+          "link": "https://www.amazon.com/gp/video/detail/0TISNM7RCZITQ9L58PCK16Y08I?ref_=atv_dp",
+          "price": "USD3.99"
         },
         {
           "service": "netflix",
@@ -12213,27 +12570,6 @@
           "quality": "uhd",
           "link": "https://athome.fandango.com/content/browse/details/Fury/609771",
           "price": "USD3.99"
-        },
-        {
-          "service": "fandango",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://athome.fandango.com/content/browse/details/Fury/609771",
-          "price": "USD13.99"
-        },
-        {
-          "service": "prime",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://www.amazon.com/gp/video/region/eu/detail/0TISNM7RCZITQ9L58PCK16Y08I?ref_=atv_dp",
-          "price": "USD3.99"
-        },
-        {
-          "service": "apple",
-          "type": "buy",
-          "quality": "uhd",
-          "link": "https://tv.apple.com/us/movie/fury/umc.cmc.4wfs3tno6kih50j21qgn1n0m3?playableId=tvs.sbd.9001%3A922628991",
-          "price": "USD14.99"
         },
         {
           "service": "apple",
@@ -12266,13 +12602,6 @@
       "streaming_options": [
         {
           "service": "prime",
-          "type": "buy",
-          "quality": "hd",
-          "link": "https://www.amazon.com/gp/video/detail/0KC93QN6E3M843ZF9I64DCUP7L?ref_=atv_dp",
-          "price": "USD14.99"
-        },
-        {
-          "service": "prime",
           "type": "rent",
           "quality": "uhd",
           "link": "https://www.amazon.com/gp/video/detail/0KC93QN6E3M843ZF9I64DCUP7L?ref_=atv_dp",
@@ -12291,6 +12620,13 @@
           "quality": "sd",
           "link": "https://www.amazon.com/gp/video/detail/0KC93QN6E3M843ZF9I64DCUP7L?ref_=atv_dp",
           "price": "USD2.99"
+        },
+        {
+          "service": "prime",
+          "type": "buy",
+          "quality": "hd",
+          "link": "https://www.amazon.com/gp/video/detail/0KC93QN6E3M843ZF9I64DCUP7L?ref_=atv_dp",
+          "price": "USD14.99"
         },
         {
           "service": "prime",
